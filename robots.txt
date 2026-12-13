@@ -1,8 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devduostudio.com/sitemap.xml 
-
 User-agent: GPTBot
 Allow: /
 
@@ -14,3 +12,5 @@ Allow: /
 
 User-agent: PerplexityBot
 Allow: /
+
+Sitemap: https://devduostudio.com/sitemap.xml
