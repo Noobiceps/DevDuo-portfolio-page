@@ -1,0 +1,18 @@
+# DevDuo Studio
+
+> DevDuo Studio is a two-person web development studio in India. It builds custom web apps, business automation (mainly with n8n and Google Sheets) and websites for small businesses such as hotels and shops.
+
+## Pages
+
+- [Home](https://devduostudio.com/): What the studio does, with answers to common questions.
+- [Services](https://devduostudio.com/services.html): Custom web apps, workflow automation and business websites, with pricing and timeline answers.
+- [Projects](https://devduostudio.com/projects.html): Live apps and websites built by the studio, including Hotel Mahal and Hotel Red Velvet.
+- [Automation](https://devduostudio.com/automation.html): Invoice reminders, sheet sync and other repetitive tasks that are automated.
+- [About](https://devduostudio.com/about.html): The two people behind the studio and the tech they use.
+- [Contact](https://devduostudio.com/contact.html): How to send a project enquiry.
+
+## Facts
+
+- Based in India.
+- Contact: devduostudio26@gmail.com
+- Also on LinkedIn: https://www.linkedin.com/in/devduo-studio-b7164043b/ and GitHub: https://github.com/Noobiceps
