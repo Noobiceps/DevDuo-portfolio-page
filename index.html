@@ -518,7 +518,7 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 .branding-content{ position:absolute; left:2.5em; right:2.5em; bottom:2.5em; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:2.5em 1.5em; align-items:start; }
 .branding-item{ border-top:1px solid var(--line); padding-top:1.25em; }
 .branding-item-head{ display:flex; gap:1.25em; margin-bottom:.8em; }
-.branding-item-head .n{ opacity:.6; }
+.branding-item-head .n{ opacity:.7; } /* .7 keeps WCAG AA contrast (4.5:1+) on all cream backgrounds */
 .branding-item p{ opacity:.66; line-height:1.45; }
 .branding-item .pill{ margin-top:1em; }
 .flow{ display:flex; flex-wrap:wrap; gap:.35em; margin-top:1em; }
@@ -561,7 +561,7 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 .step-main{ display:grid; grid-template-columns:1fr 1fr; gap:2.5em; margin-top:3em; }
 .step-content{ border-top:1px solid var(--line); }
 .step-item{ display:grid; grid-template-columns:4.5em 1fr; gap:1em; padding:1.7em 0; border-bottom:1px solid var(--line); }
-.step-item .n{ opacity:.55; }
+.step-item .n{ opacity:.7; }
 .step-item h3{ font-size:1.35em; font-weight:600; letter-spacing:-.02em; margin-bottom:.55em; }
 .step-item p{ opacity:.68; line-height:1.5; max-width:36em; }
 
@@ -606,7 +606,7 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 .copy-btn:hover{ border-color:var(--esp); }
 .copy-btn.ok{ background:var(--sand); border-color:var(--sand); }
 .footer-links{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5em; align-content:start; }
-.footer-links .fh{ font-weight:400; opacity:.55; margin-bottom:1em; font-size:.9em; }
+.footer-links .fh{ font-weight:400; opacity:.7; margin-bottom:1em; font-size:.9em; }
 .footer-links li{ padding:.22em 0; }
 .footer-links li a{ display:inline-block; padding:.3em 0; min-height:24px; }
 .footer-links a{ background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat; transition:background-size .6s var(--ease); }
