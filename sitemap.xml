@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://devduostudio.com/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://devduostudio.com/services/website-design-development.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://devduostudio.com/services/hotel-website-design.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://devduostudio.com/services/cinema-theatre-software.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://devduostudio.com/services/restaurant-software.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://devduostudio.com/services/custom-software-development.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://devduostudio.com/services/business-automation.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://devduostudio.com/projects/hotel-mahal.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/hotel-red-velvet.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/shyam-smriti.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/restaurant-inventory.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/bill-tracker.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/expense-tracker.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/work-together.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/invoice-reminder.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://devduostudio.com/projects/cinema-qr.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://devduostudio.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/services/website-design-development.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/services/hotel-website-design.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/services/cinema-theatre-software.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/services/restaurant-software.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/services/custom-software-development.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/services/business-automation.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/hotel-mahal.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/hotel-red-velvet.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/shyam-smriti.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/restaurant-inventory.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/bill-tracker.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/expense-tracker.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/work-together.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/invoice-reminder.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/cinema-qr.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/services/ecommerce-website-development.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://devduostudio.com/projects/saree-mall.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>

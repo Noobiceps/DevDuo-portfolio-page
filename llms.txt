@@ -1,22 +1,24 @@
 # DevDuo Studio
 
-> Website design, custom software, web app development and business automation studio in India, run by Shudh and Ankita. We build websites for hotels, restaurants and businesses, in-seat food ordering software for cinemas, restaurant inventory software, custom web apps and n8n/AI automation, then host and maintain them. Contact: devduostudio26@gmail.com
+> Website design, custom software, web app development and business automation studio in India, run by Shudh and Ankita. We build websites for hotels, restaurants and businesses, in-seat food ordering software for cinemas, restaurant inventory software, custom web apps and n8n/AI automation, then host and maintain them. Contact: devduostudio26@gmail.com, phone and WhatsApp +91 79809 37266
 
 ## Services
-- [Website Design & Development](https://devduostudio.com/services/website-design-development.html): Website designer in India: fast, mobile-first, SEO-ready websites for hotels, restaurants, shops and startups, hosted and maintained by DevDuo Studio.
+- [Website Design & Development](https://devduostudio.com/services/website-design-development.html): Website design company in India: web design services for hotels, restaurants, shops and startups. Fast, mobile-first, SEO-ready, hosted and maintained.
 - [Hotel Website Design](https://devduostudio.com/services/hotel-website-design.html): Hotel website design in India: rooms, banquet, restaurant, gallery, WhatsApp and Book Now buttons for direct bookings. See our live hotel sites.
-- [Cinema & Theatre Software](https://devduostudio.com/services/cinema-theatre-software.html): Cinema & theatre software: in-seat QR food ordering, Razorpay payments, food-court order screens, owner reports and GST invoices. By DevDuo Studio.
+- [Cinema & Theatre Software](https://devduostudio.com/services/cinema-theatre-software.html): QR code food ordering system for cinemas and theatres: guests scan to order from their seat and pay by UPI. Kitchen screens, reports and GST invoices.
 - [Restaurant Software](https://devduostudio.com/services/restaurant-software.html): Restaurant software in India: inventory, kitchen issue, waste tracking, vendor ledger with running dues, Excel import and multi-outlet support.
-- [Custom Software & Web Apps](https://devduostudio.com/services/custom-software-development.html): Custom software & web app development in India: dashboards, inventory, billing, approval apps and internal tools built around how you work.
-- [Business Automation & AI](https://devduostudio.com/services/business-automation.html): Business automation in India: n8n workflows, Google Sheets automation, invoice reminders, email follow-ups and AI helpers that save hours every week.
+- [Custom Software & Web Apps](https://devduostudio.com/services/custom-software-development.html): Custom software development company in India: web app development for dashboards, inventory, billing, approvals and internal tools, built around how you work.
+- [E-commerce Website Development](https://devduostudio.com/services/ecommerce-website-development.html): E-commerce website development in India: Shopify or custom online stores with UPI payments, coupons, stock and WhatsApp, made to sell on a phone.
+- [Business Automation & AI](https://devduostudio.com/services/business-automation.html): n8n workflow automation and AI automation for businesses in India: invoice reminders, WhatsApp and email follow-ups, Google Sheets automation and reports.
 
 ## Projects
 - [Hotel Mahal](https://devduostudio.com/projects/hotel-mahal.html): Hotel website design for Hotel Mahal, Chinsurah, Hooghly: rooms, restaurant, banquet hall, gallery, enquiry and WhatsApp booking. By DevDuo Studio.
 - [Hotel Red Velvet](https://devduostudio.com/projects/hotel-red-velvet.html): Hotel website for Hotel Red Velvet, Naihati: rooms and suites, amenities, attractions, guest reviews, Book Now and WhatsApp. By DevDuo Studio.
 - [Shyam Smriti Magazine](https://devduostudio.com/projects/shyam-smriti.html): Online magazine website for Sri Gokul Dham: browse every issue, read it online or download the PDF. Website design and development by DevDuo Studio.
+- [Saree Mall](https://devduostudio.com/projects/saree-mall.html): Saree e-commerce website demo: collections with filters, product pages, bag with coupons, checkout and WhatsApp. Online store design by DevDuo Studio.
 - [Cinema QR Food Ordering](https://devduostudio.com/projects/cinema-qr.html): Cinema QR code food ordering: guests scan the seat QR, order and pay by UPI, the kitchen gets a live order board and owners get reports and GST invoices.
 - [Restaurant Inventory & Procurement](https://devduostudio.com/projects/restaurant-inventory.html): Custom restaurant inventory software: multi-outlet stock, kitchen issue, waste, vendor ledger with running dues and Excel import. Live on AWS.
 - [Bill Tracker](https://devduostudio.com/projects/bill-tracker.html): Bill Tracker web app: due dates and autopay status for every bill, a 3-day due-soon flag, due-date calendar and monthly summary. Built by DevDuo Studio.
 - [Expense Tracker](https://devduostudio.com/projects/expense-tracker.html): Expense Tracker web app: add and categorise expenses, see category totals as percentages with a chart, and filter by date or category. Built by DevDuo Studio.
 - [Work Together App](https://devduostudio.com/projects/work-together.html): Work Together web app: create a private pod with your partner or team, share tasks, track weekly progress and export to your calendar. Built by DevDuo Studio.
-- [Automated Invoice Reminder](https://devduostudio.com/projects/invoice-reminder.html): Business automation case study: an n8n workflow reads a Google Sheet of invoices and emails clients a polite follow-up on anything outstanding. Built by DevDuo Studio.
+- [Automated Invoice Reminder](https://devduostudio.com/projects/invoice-reminder.html): Automation case study: an n8n workflow reads a Google Sheet of invoices and emails clients a polite follow-up on anything outstanding.

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saree Mall: E-commerce Website Design | DevDuo Studio</title>
+<meta name="description" content="Saree e-commerce website demo: collections with filters, product pages, bag with coupons, checkout and WhatsApp. Online store design by DevDuo Studio.">
+<link rel="canonical" href="https://devduostudio.com/projects/saree-mall.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#F3ECE2">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="DevDuo Studio">
+<meta property="og:title" content="Saree Mall: E-commerce Website Design | DevDuo Studio">
+<meta property="og:description" content="Saree e-commerce website demo: collections with filters, product pages, bag with coupons, checkout and WhatsApp. Online store design by DevDuo Studio.">
+<meta property="og:url" content="https://devduostudio.com/projects/saree-mall.html">
+<meta property="og:image" content="https://devduostudio.com/images/saree-mall-1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Saree Mall: E-commerce Website Design | DevDuo Studio">
+<meta name="twitter:description" content="Saree e-commerce website demo: collections with filters, product pages, bag with coupons, checkout and WhatsApp. Online store design by DevDuo Studio.">
+<meta name="twitter:image" content="https://devduostudio.com/images/saree-mall-1.webp">
+<link rel="preload" href="../assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400 800;font-display:swap;src:url(../assets/fonts/inter-tight-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+/* DevDuo Studio - project & service pages. Light on purpose: no scripts, no animation libraries. */
+:root{
+  --cream:#F3ECE2; --cream-2:#E9DDCB; --card:#FBF8F3; --esp:#22170F; --esp-2:#30231A;
+  --brown:#5A3B28; --sand:#D8BA8A; --caramel:#A9773F; --line:rgba(34,23,15,.14);
+  --font:'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+body{ background:var(--cream); color:var(--esp); font-family:var(--font); font-size:clamp(15px,1.05vw,19px); line-height:1.5; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; }
+ul{ list-style:none; }
+:focus-visible{ outline:2px solid var(--caramel); outline-offset:3px; }
+::selection{ background:var(--sand); }
+.skip{ position:absolute; left:-9999px; top:0; background:var(--esp); color:var(--cream); padding:.7em 1em; z-index:10; }
+.skip:focus{ left:1em; top:1em; }
+.wrap{ width:100%; max-width:84em; margin:0 auto; padding:0 2.2em; }
+
+.nav{ position:sticky; top:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:1.1em 2.2em; background:rgba(243,236,226,.92); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+.logo{ font-size:1.3em; font-weight:600; letter-spacing:-.045em; text-decoration:none; }
+.nav nav{ display:flex; gap:2em; align-items:center; }
+.nav nav a{ text-decoration:none; }
+.nav nav a:hover{ text-decoration:underline; text-underline-offset:.25em; }
+.nav-cta{ background:var(--esp); color:var(--cream) !important; padding:.55em 1.1em; border-radius:999px; }
+
+.crumbs{ font-size:.85em; opacity:.82; padding:2.2em 0 3em; }
+.crumbs a{ text-decoration:none; display:inline-block; padding:.3em 0; } .crumbs a:hover{ text-decoration:underline; }
+.kicker{ font-size:.85em; letter-spacing:.14em; text-transform:uppercase; opacity:.8; margin-bottom:.8em; }
+h1{ font-size:clamp(2.6em,6.2vw,6em); font-weight:700; text-transform:uppercase; letter-spacing:-.045em; line-height:.92; max-width:14em; }
+h2{ font-size:1.7em; font-weight:600; letter-spacing:-.035em; line-height:1.1; margin-bottom:.7em; }
+h2.mt{ margin-top:1.6em; }
+.intro{ display:grid; grid-template-columns:1.2fr 1fr; gap:3em; margin-top:2.4em; align-items:start; }
+.lede{ font-size:1.45em; line-height:1.3; letter-spacing:-.02em; }
+.facts div{ display:grid; grid-template-columns:7em 1fr; gap:1em; padding:.75em 0; border-bottom:1px solid var(--line); }
+.facts div:first-child{ border-top:1px solid var(--line); }
+.facts dt{ opacity:.8; }
+.actions{ display:flex; flex-wrap:wrap; gap:.8em; margin:2.4em 0 1em; }
+.btn{ display:inline-flex; align-items:center; height:3em; padding:0 1.5em; border-radius:999px; background:var(--esp); color:var(--cream); text-decoration:none; font-weight:500; transition:background .3s; }
+.btn:hover{ background:var(--brown); }
+.btn.ghost{ background:transparent; color:var(--esp); border:1px solid var(--esp); }
+.btn.ghost:hover{ background:var(--esp); color:var(--cream); }
+.note{ opacity:.65; font-size:.92em; }
+
+.gallery{ display:grid; gap:2.2em; margin:3em 0 5em; }
+.gallery figure{ background:var(--card); border-radius:.5em; overflow:hidden; border:1px solid var(--line); }
+.gallery img{ width:100%; }
+.gallery figcaption{ padding:.9em 1.2em; font-size:.9em; opacity:.7; }
+
+.cols{ display:grid; grid-template-columns:1fr 1fr; gap:4em; padding:4em 0; border-top:1px solid var(--line); }
+.cols p{ margin-bottom:1em; max-width:36em; opacity:.85; }
+.prose{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2.5em; padding:4em 0; margin-top:3em; border-top:1px solid var(--line); }
+.prose p{ opacity:.82; }
+.checks li{ display:flex; gap:.75em; padding:.45em 0; align-items:center; }
+.checks li::before{ content:""; flex:none; width:1.25em; height:1.25em; border-radius:50%; background:var(--brown) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.3l2.7 2.7L14.2 7.4' fill='none' stroke='%23D8BA8A' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat; }
+.links li{ border-bottom:1px solid var(--line); }
+.links a{ display:block; padding:.8em 0; text-decoration:none; font-weight:500; }
+.links a:hover{ padding-left:.4em; transition:padding .3s; }
+
+.more{ padding:4em 0; border-top:1px solid var(--line); }
+.cards{ display:grid; grid-template-columns:repeat(auto-fill,minmax(17em,1fr)); gap:1.5em; }
+.card{ display:flex; flex-direction:column; gap:.5em; text-decoration:none; }
+.card img{ aspect-ratio:4/3; object-fit:cover; border-radius:.4em; background:var(--esp-2); transition:transform .6s cubic-bezier(.17,.84,.44,1); }
+.card:hover img{ transform:scale(.97); }
+.card-k{ font-size:.85em; opacity:.8; margin-top:.4em; }
+.card-n{ font-size:1.2em; font-weight:600; letter-spacing:-.02em; }
+
+.faq details{ border-top:1px solid var(--line); }
+.faq details:last-child{ border-bottom:1px solid var(--line); }
+.faq summary{ cursor:pointer; list-style:none; display:flex; justify-content:space-between; gap:1em; padding:1em 0; font-weight:500; }
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::after{ content:"+"; }
+.faq details[open] summary::after{ content:"−"; }
+.faq p{ padding-bottom:1em; }
+
+.foot{ background:var(--esp); color:var(--cream); padding:5em 0 2em; margin-top:2em; }
+.foot-cta{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:2em; padding-bottom:3em; border-bottom:1px solid rgba(243,236,226,.18); }
+.foot .big{ font-size:clamp(1.6em,3vw,2.6em); line-height:1.08; letter-spacing:-.03em; max-width:18em; }
+.foot .btn{ background:var(--sand); color:var(--esp); }
+.foot-cols{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2em; padding:3em 0; }
+.foot .fh{ font-size:1em; font-weight:500; opacity:.7; margin-bottom:.8em; }
+.foot li{ padding:.1em 0; }
+.foot li a{ display:inline-block; padding:.35em 0; min-height:24px; }
+.foot li a{ text-decoration:none; } .foot li a:hover{ text-decoration:underline; }
+.foot-bottom{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:1em; font-size:.85em; opacity:.75; }
+
+@media (max-width:767px){
+  .wrap, .nav{ padding-left:1.2em; padding-right:1.2em; }
+  .nav nav{ gap:1em; font-size:.9em; }
+  .nav nav a:not(.nav-cta){ display:none; }
+  .intro, .cols, .prose, .foot-cols{ grid-template-columns:1fr; gap:2em; }
+  .lede{ font-size:1.2em; }
+  .gallery{ gap:1.2em; }
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://devduostudio.com/#org",
+   "name": "DevDuo Studio",
+   "url": "https://devduostudio.com/",
+   "email": "devduostudio26@gmail.com",
+   "telephone": "+91-79809-37266",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://devduostudio.com/apple-touch-icon.png",
+    "width": 180,
+    "height": 180
+   }
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://devduostudio.com/projects/saree-mall.html#work",
+   "name": "Saree Mall",
+   "headline": "Saree Mall: E-commerce Website Design | DevDuo Studio",
+   "description": "Saree e-commerce website demo: collections with filters, product pages, bag with coupons, checkout and WhatsApp. Online store design by DevDuo Studio.",
+   "url": "https://devduostudio.com/projects/saree-mall.html",
+   "image": [
+    "https://devduostudio.com/images/saree-mall-1.webp",
+    "https://devduostudio.com/images/saree-mall-2.webp",
+    "https://devduostudio.com/images/saree-mall-3.webp",
+    "https://devduostudio.com/images/saree-mall-4.webp"
+   ],
+   "creator": {
+    "@id": "https://devduostudio.com/#org"
+   },
+   "dateCreated": "2026",
+   "keywords": "ecommerce website design, ecommerce website development, online store website, saree shop website",
+   "inLanguage": "en-IN"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devduostudio.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Projects",
+     "item": "https://devduostudio.com/#projects"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Saree Mall",
+     "item": "https://devduostudio.com/projects/saree-mall.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="/assets/js/consent.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="logo" href="../">DevDuo Studio</a>
+  <nav aria-label="Main">
+    <a href="../#projects">Projects</a>
+    <a href="../#what-we-build">Services</a>
+    <a href="https://wa.me/917980937266" target="_blank" rel="noopener" class="nav-cta">WhatsApp us</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> / <a href="../#projects">Projects</a> / <span>Saree Mall</span></nav>
+    <p class="kicker">E-commerce website · 2026</p>
+    <h1>Saree Mall</h1>
+    <div class="intro">
+      <p class="lede">An e-commerce website for a saree boutique: festive collections, filters by fabric, colour and occasion, product pages with blouse options, a bag with coupons, and a quick checkout, all fast on a phone.</p>
+      <dl class="facts">
+        <div><dt>Type</dt><dd>E-commerce website (demo store)</dd></div>
+        <div><dt>Pages</dt><dd>Home, collections, product, bag, checkout, wishlist</dd></div>
+        <div><dt>Built with</dt><dd>HTML, CSS, JavaScript, GitHub Pages</dd></div>
+        <div><dt>Built by</dt><dd>DevDuo Studio</dd></div>
+      </dl>
+    </div>
+    <div class="actions"><a class="btn" href="https://ankitaprasad1480-coder.github.io/Saree_Mall_Demo/" target="_blank" rel="noopener">View the demo store ↗</a><a class="btn ghost" href="../services/ecommerce-website-development.html">E-commerce website development →</a></div>
+    <p class="note">This is a demo store with sample products: checkout is for show and no real payment is taken.</p>
+    <div class="gallery">
+      <figure><img src="../images/saree-mall-1.webp" srcset="../images/saree-mall-1-480.webp 480w, ../images/saree-mall-1-800.webp 800w, ../images/saree-mall-1.webp 1040w" sizes="(max-width:767px) 92vw, min(80em, 92vw)" width="1040" height="660" fetchpriority="high" decoding="async" alt="Saree Mall: home page with the festive hero and shop menu"><figcaption>Home page: festive hero, offer bar, search, wishlist and bag</figcaption></figure><figure><img src="../images/saree-mall-2.webp" srcset="../images/saree-mall-2-480.webp 480w, ../images/saree-mall-2-800.webp 800w, ../images/saree-mall-2.webp 1040w" sizes="(max-width:767px) 92vw, min(80em, 92vw)" width="1040" height="660" loading="lazy" decoding="async" alt="Saree Mall: collection page with price, colour, fabric and occasion filters"><figcaption>Collection page: filters for price, colour, fabric and occasion, discount badges and low-stock tags</figcaption></figure><figure><img src="../images/saree-mall-3.webp" srcset="../images/saree-mall-3-480.webp 480w, ../images/saree-mall-3-800.webp 800w, ../images/saree-mall-3.webp 1040w" sizes="(max-width:767px) 92vw, min(80em, 92vw)" width="1040" height="660" loading="lazy" decoding="async" alt="Saree Mall: product page with the bag open showing coupon and price breakdown"><figcaption>Product page and bag: blouse options, pincode check, coupon code and MRP / discount breakdown</figcaption></figure><figure><img src="../images/saree-mall-4.webp" srcset="../images/saree-mall-4-480.webp 480w, ../images/saree-mall-4-800.webp 800w, ../images/saree-mall-4.webp 1040w" sizes="(max-width:767px) 92vw, min(80em, 92vw)" width="1040" height="660" loading="lazy" decoding="async" alt="Saree Mall: the store on a phone: home, product and bag"><figcaption>On a phone: home, product page and bag</figcaption></figure>
+    </div>
+    <div class="prose">
+      <section><h2>Made to sell</h2><p>Discount badges, "only 2 left" tags, a flash-sale timer, a welcome coupon and "just bought" notes give shoppers a reason to buy today, without getting in the way.</p></section>
+      <section><h2>Easy to browse</h2><p>Collections by mood and occasion (wedding, festive, bridal), filters for price, colour and fabric, search, quick view and a wishlist, so shoppers find the right saree in a few taps.</p></section>
+      <section><h2>Fast on a phone</h2><p>Most saree shoppers browse on their phone. Pages are light, pictures load as you scroll, and a WhatsApp button is always one tap away for questions about fabric or blouse stitching.</p></section>
+    </div>
+    <div class="cols">
+      <section><h2>About the project</h2><p>Saree Mall is a demo online store we built to show what a boutique's own website can look like: the feel of a premium brand, with the shopping tools of a big marketplace.</p><p>This demo is hand-coded, not built on Shopify. We can build the same store on Shopify, or as a custom store with Razorpay payments, stock and order management, depending on what the business needs.</p></section>
+      <section><h2>What it does</h2><ul class="checks"><li>Collections, search and filters</li><li>Product pages with options and gallery</li><li>Discount, low-stock and sale badges</li><li>Bag with coupon codes and price breakdown</li><li>Checkout with UPI, card or cash on delivery</li><li>Pincode delivery check</li><li>Wishlist and quick view</li><li>WhatsApp chat button</li></ul>
+        <h2 class="mt">Related services</h2><ul class="links"><li><a href="../services/ecommerce-website-development.html">E-commerce Website Development →</a></li><li><a href="../services/website-design-development.html">Website Design &amp; Development →</a></li><li><a href="../services/ecommerce-website-development.html">E-commerce Website Development</a></li></ul></section>
+    </div>
+    <section class="more"><h2>More projects</h2><div class="cards"><a class="card" href="../projects/cinema-qr.html">
+        <img src="../images/cinema-qr-1-800.webp" srcset="../images/cinema-qr-1-480.webp 480w, ../images/cinema-qr-1-800.webp 800w, ../images/cinema-qr-1.webp 1040w" sizes="(max-width:767px) 92vw, 26em" width="1040" height="660" loading="lazy" decoding="async" alt="Cinema QR Food Ordering: guest phone screens">
+        <span class="card-k">Cinema software · 2026</span><span class="card-n">Cinema QR Food Ordering →</span></a><a class="card" href="../projects/hotel-mahal.html">
+        <img src="../images/tour-hotel-mahal-1-800.webp" srcset="../images/tour-hotel-mahal-1-480.webp 480w, ../images/tour-hotel-mahal-1-800.webp 800w, ../images/tour-hotel-mahal-1.webp 1040w" sizes="(max-width:767px) 92vw, 26em" width="1040" height="660" loading="lazy" decoding="async" alt="Hotel Mahal: Welcome">
+        <span class="card-k">Hotel website · 2026</span><span class="card-n">Hotel Mahal →</span></a><a class="card" href="../projects/shyam-smriti.html">
+        <img src="../images/tour-shyam-smriti-1-800.webp" srcset="../images/tour-shyam-smriti-1-480.webp 480w, ../images/tour-shyam-smriti-1-800.webp 800w, ../images/tour-shyam-smriti-1.webp 1040w" sizes="(max-width:767px) 92vw, 26em" width="1040" height="660" loading="lazy" decoding="async" alt="Shyam Smriti Magazine: Issues">
+        <span class="card-k">Online magazine website · 2026</span><span class="card-n">Shyam Smriti Magazine →</span></a></div></section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cta">
+      <p class="big">Tell us what your business is spending too much time tracking by hand.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:.8em"><a class="btn" href="mailto:devduostudio26@gmail.com">devduostudio26@gmail.com →</a><a class="btn" href="https://wa.me/917980937266" target="_blank" rel="noopener">WhatsApp +91 79809 37266 →</a></div>
+    </div>
+    <div class="foot-cols">
+      <div><h3 class="fh">Services</h3><ul><li><a href="../services/website-design-development.html">Website Design &amp; Development</a></li><li><a href="../services/ecommerce-website-development.html">E-commerce Website Development</a></li><li><a href="../services/hotel-website-design.html">Hotel Website Design</a></li><li><a href="../services/cinema-theatre-software.html">Cinema &amp; Theatre Software</a></li><li><a href="../services/restaurant-software.html">Restaurant Software</a></li><li><a href="../services/custom-software-development.html">Custom Software &amp; Web Apps</a></li><li><a href="../services/business-automation.html">Business Automation &amp; AI</a></li></ul></div>
+      <div><h3 class="fh">Projects</h3><ul><li><a href="../projects/hotel-mahal.html">Hotel Mahal</a></li><li><a href="../projects/hotel-red-velvet.html">Hotel Red Velvet</a></li><li><a href="../projects/shyam-smriti.html">Shyam Smriti Magazine</a></li><li><a href="../projects/cinema-qr.html">Cinema QR Food Ordering</a></li><li><a href="../projects/restaurant-inventory.html">Restaurant Inventory &amp; Procurement</a></li><li><a href="../projects/bill-tracker.html">Bill Tracker</a></li><li><a href="../projects/expense-tracker.html">Expense Tracker</a></li><li><a href="../projects/work-together.html">Work Together App</a></li><li><a href="../projects/invoice-reminder.html">Automated Invoice Reminder</a></li></ul></div>
+      <div><h3 class="fh">Studio</h3><ul><li><a href="../">Home</a></li><li><a href="../#about">About us</a></li><li><a href="../#faq">FAQ</a></li><li><a href="mailto:devduostudio26@gmail.com">Email</a></li><li><a href="https://wa.me/917980937266" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+917980937266">+91 79809 37266</a></li><li><a href="/privacy.html">Privacy &amp; cookies</a></li><li><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>DevDuo Studio · Shudh &amp; Ankita · Website design &amp; software development, India</span><span>est. 2026</span></div>
+  </div>
+</footer>
+</body>
+</html>

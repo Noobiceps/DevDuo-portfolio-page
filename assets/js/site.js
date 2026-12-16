@@ -366,7 +366,7 @@ window.initHeroVisual = function (opt) {
     safe('plan cards', function () {
       gsap.from($$('.plan-item'), { y: '6em', opacity: 0, duration: 1.25, ease: 'primaryOut', stagger: { amount: 0.4 }, scrollTrigger: { trigger: '.plan-content', start: 'top 85%' } });
       gsap.from($$('.step-item .n'), { opacity: 0, x: '-1em', duration: 1, stagger: 0.15, ease: 'primaryOut', scrollTrigger: { trigger: '.step-content', start: 'top 80%' } });
-      gsap.from($$('.partner-item'), { y: '2.5em', opacity: 0, duration: 1.1, stagger: 0.08, ease: 'primaryOut', scrollTrigger: { trigger: '.partner-list', start: 'top 85%' } });
+      if ($$('.partner-item').length) gsap.from($$('.partner-item'), { y: '2.5em', opacity: 0, duration: 1.1, stagger: 0.08, ease: 'primaryOut', scrollTrigger: { trigger: '.partner-list', start: 'top 85%' } });
       gsap.from($$('.footer-links > div'), { y: '2em', opacity: 0, duration: 1.1, stagger: 0.1, ease: 'primaryOut', scrollTrigger: { trigger: '.footer-links', start: 'top 90%' } });
     });
 
@@ -411,12 +411,14 @@ window.initHeroVisual = function (opt) {
     /* first load: the hero builds in straight away (no loading screen) */
     safe('intro', function () {
       if (performance.now() > 850) { root.classList.add('hero-ready'); return; }
-      var head = SplitText.create('[data-hero-head]', { type: 'lines,words,chars', mask: 'lines' });
+      /* phones: the headline is already shown by CSS at first paint, so it is not animated */
+      var small = window.matchMedia('(max-width:767px)').matches;
+      var head = small ? null : SplitText.create('[data-hero-head]', { type: 'lines,words,chars', mask: 'lines' });
       var text = SplitText.create('[data-hero-text]', { type: 'lines,words', mask: 'lines', aria: 'none' });
       root.classList.add('hero-ready');
-      gsap.timeline()
-        .from(head.chars, { yPercent: 110, duration: 0.9, ease: 'primaryOut', stagger: { amount: 0.2 } }, 0)
-        .from(text.lines, { yPercent: 110, stagger: 0.08, duration: 0.9, ease: 'primaryOut' }, 0.15)
+      var tl = gsap.timeline();
+      if (head) tl.from(head.chars, { yPercent: 110, duration: 0.9, ease: 'primaryOut', stagger: { amount: 0.2 } }, 0);
+      tl.from(text.lines, { yPercent: 110, stagger: 0.08, duration: 0.9, ease: 'primaryOut' }, 0.15)
         .from('[data-hero-btn]', { yPercent: 50, opacity: 0, ease: 'primaryOut', duration: 0.8 }, 0.3)
         .from('.reels-wrap', { scale: 0.6, opacity: 0, ease: 'primaryOut', duration: 0.9 }, 0.2)
         .from('.reels-text', { opacity: 0, y: '0.6em', duration: 0.6, ease: 'primaryOut' }, 0.5);
