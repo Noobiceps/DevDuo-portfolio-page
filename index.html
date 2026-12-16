@@ -778,11 +778,9 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
 .faq-list summary::after{ content:"+"; flex:none; font-weight:400; transition:transform .4s var(--ease); }
 .faq-list details[open] summary::after{ transform:rotate(45deg); }
 .faq-list p{ padding:0 0 1.4em; max-width:38em; opacity:.75; line-height:1.5; }
-.footer-links a[target]{ white-space:nowrap; }
 @media (max-width:767px){
   /* phones: two footer columns and wrapping links, so long service names don't run into the next column */
   .footer-links{ grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:2em; }
-  .footer-links a[target]{ white-space:normal; }
   .svc{ padding:5em 0 4em; }
   .svc-top, .faq-main{ grid-template-columns:1fr; }
   .svc-grid{ grid-template-columns:1fr; }
