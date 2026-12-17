@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact DevDuo Studio | Website &amp; Software Enquiry</title>
+<meta name="description" content="Tell DevDuo Studio about your website, custom software or automation project. Send the form, WhatsApp +91 79809 37266 or email us. Based in India.">
+<link rel="canonical" href="https://devduostudio.com/contact.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#22170F">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="DevDuo Studio">
+<meta property="og:title" content="Contact DevDuo Studio | Website &amp; Software Enquiry">
+<meta property="og:description" content="Tell DevDuo Studio about your website, custom software or automation project. Send the form, WhatsApp +91 79809 37266 or email us. Based in India.">
+<meta property="og:url" content="https://devduostudio.com/contact.html">
+<meta property="og:image" content="https://devduostudio.com/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact DevDuo Studio | Website &amp; Software Enquiry">
+<meta name="twitter:description" content="Tell DevDuo Studio about your website, custom software or automation project. Send the form, WhatsApp +91 79809 37266 or email us. Based in India.">
+<meta name="twitter:image" content="https://devduostudio.com/preview.jpg">
+<link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/images/cinema-qr-1-800.webp" imagesrcset="/images/cinema-qr-1-480.webp 480w, /images/cinema-qr-1-800.webp 800w, /images/cinema-qr-1.webp 1040w" imagesizes="100vw" fetchpriority="high">
+<style>@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/inter-tight-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+/* DevDuo Studio - contact page. No animation libraries; one small script for the form. */
+:root{
+  --cream:#F3ECE2; --cream-2:#E9DDCB; --card:#FBF8F3; --esp:#22170F; --esp-2:#30231A;
+  --brown:#5A3B28; --sand:#D8BA8A; --caramel:#A9773F; --line:rgba(34,23,15,.14);
+  --font:'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+body{ background:var(--esp); color:var(--esp); font-family:var(--font); font-size:clamp(15px,1.05vw,19px); line-height:1.5; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; }
+ul, ol{ list-style:none; }
+:focus-visible{ outline:2px solid var(--caramel); outline-offset:3px; }
+::selection{ background:var(--sand); color:var(--esp); }
+.skip{ position:absolute; left:-9999px; top:0; background:var(--cream); color:var(--esp); padding:.7em 1em; z-index:10; }
+.skip:focus{ left:1em; top:1em; }
+.wrap{ width:100%; max-width:84em; margin:0 auto; padding:0 2.2em; }
+
+.nav{ position:absolute; top:0; left:0; right:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:1.1em 2.2em; color:var(--cream); border-bottom:1px solid rgba(243,236,226,.14); }
+.logo{ font-size:1.3em; font-weight:600; letter-spacing:-.045em; text-decoration:none; }
+.nav nav{ display:flex; gap:2em; align-items:center; }
+.nav nav a{ text-decoration:none; }
+.nav nav a:hover{ text-decoration:underline; text-underline-offset:.25em; }
+.nav-cta{ background:var(--sand); color:var(--esp) !important; padding:.55em 1.1em; border-radius:999px; }
+
+/* Hero with the cinema QR screens behind the form */
+.hero{ position:relative; isolation:isolate; overflow:hidden; color:var(--cream); padding:7.5em 0 5em; min-height:100vh; min-height:100svh; display:flex; align-items:center; }
+.hero-bg{ position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; object-position:30% center; transform:scale(1.06); filter:blur(1.5px) saturate(1.1); }
+.hero::before{ content:""; position:absolute; inset:0; z-index:-1;
+  background:
+    radial-gradient(ellipse 60% 70% at 78% 50%, rgba(34,23,15,.35), rgba(34,23,15,0) 70%),
+    linear-gradient(100deg, rgba(34,23,15,.96) 0%, rgba(34,23,15,.86) 38%, rgba(34,23,15,.55) 70%, rgba(34,23,15,.7) 100%); }
+.hero::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:8em; z-index:-1; background:linear-gradient(rgba(34,23,15,0), var(--esp)); }
+.hero-grid{ display:grid; grid-template-columns:1fr minmax(0,31em); gap:4em; align-items:center; }
+.kicker{ font-size:.85em; letter-spacing:.14em; text-transform:uppercase; color:var(--sand); margin-bottom:1em; }
+h1{ font-size:clamp(2.6em,5.6vw,5.4em); font-weight:700; text-transform:uppercase; letter-spacing:-.045em; line-height:.92; max-width:9.5em; }
+.lede{ font-size:1.3em; line-height:1.35; letter-spacing:-.015em; max-width:24em; margin-top:1.1em; opacity:.88; }
+.direct{ margin-top:2.4em; display:grid; gap:.7em; max-width:26em; }
+.direct a{ display:flex; align-items:center; gap:1em; padding:.85em 1.1em; border:1px solid rgba(243,236,226,.2); border-radius:.7em; text-decoration:none; background:rgba(34,23,15,.35); transition:background .3s, border-color .3s; }
+.direct a:hover{ background:rgba(243,236,226,.08); border-color:rgba(243,236,226,.45); }
+.direct .ic{ flex:none; width:2.3em; height:2.3em; border-radius:50%; display:grid; place-items:center; background:var(--sand); color:var(--esp); }
+.direct .ic svg{ width:1.1em; height:1.1em; }
+.direct small{ display:block; font-size:.8em; opacity:.75; }
+.direct strong{ font-weight:500; }
+
+/* Form card */
+.card{ background:var(--card); color:var(--esp); border-radius:1em; padding:2em 2em 1.7em; box-shadow:0 30px 80px -20px rgba(0,0,0,.55); }
+.card h2{ font-size:1.55em; font-weight:600; letter-spacing:-.035em; line-height:1.1; }
+.card .sub{ font-size:.92em; opacity:.75; margin:.4em 0 1.4em; }
+.row{ display:grid; grid-template-columns:1fr 1fr; gap:.9em; }
+.field{ margin-bottom:.95em; }
+label, .lbl{ display:block; font-size:.85em; font-weight:500; margin-bottom:.35em; }
+.req{ color:var(--caramel); }
+input, select, textarea{ width:100%; font:inherit; font-size:16px; color:var(--esp); background:#fff; border:1px solid rgba(34,23,15,.22); border-radius:.5em; padding:.7em .8em; min-height:46px; transition:border-color .2s, box-shadow .2s; }
+textarea{ resize:vertical; min-height:7.5em; line-height:1.45; }
+select{ appearance:none; -webkit-appearance:none; padding-right:2.2em; background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%2322170F' stroke-width='1.5'/%3E%3C/svg%3E") right .85em center/.75em no-repeat; }
+input:focus, select:focus, textarea:focus{ outline:none; border-color:var(--caramel); box-shadow:0 0 0 3px rgba(169,119,63,.22); }
+input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="true"]{ border-color:#B3261E; }
+.phone{ display:grid; grid-template-columns:6.2em 1fr; gap:.5em; }
+.chips{ display:flex; flex-wrap:wrap; gap:.5em; border:0; }
+.chips legend{ margin-bottom:.35em; }
+.chips label{ margin:0; font-weight:400; font-size:.9em; }
+.chips input{ position:absolute; opacity:0; width:1px; height:1px; min-height:0; }
+.chips span{ display:inline-flex; align-items:center; min-height:40px; padding:0 1em; border-radius:999px; border:1px solid rgba(34,23,15,.25); cursor:pointer; transition:background .2s, color .2s, border-color .2s; }
+.chips input:checked + span{ background:var(--esp); color:var(--cream); border-color:var(--esp); }
+.chips input:focus-visible + span{ outline:2px solid var(--caramel); outline-offset:2px; }
+.hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+.cf-turnstile{ margin:.3em 0 .9em; min-height:0; }
+.send{ width:100%; display:inline-flex; justify-content:center; align-items:center; gap:.6em; min-height:3.2em; border:0; border-radius:999px; background:var(--esp); color:var(--cream); font:inherit; font-weight:500; cursor:pointer; transition:background .3s; }
+.send:hover{ background:var(--brown); }
+.send[disabled]{ opacity:.6; cursor:wait; }
+.status{ min-height:1.4em; margin-top:.8em; font-size:.92em; }
+.status.ok{ color:#2E6B3A; font-weight:500; }
+.status.err{ color:#B3261E; }
+.fine{ font-size:.78em; opacity:.7; margin-top:.6em; }
+.done{ text-align:center; padding:2.5em 0 1.5em; }
+.done .tick{ width:3.4em; height:3.4em; border-radius:50%; background:var(--esp); color:var(--sand); display:grid; place-items:center; margin:0 auto 1.2em; }
+.done p{ opacity:.8; margin-top:.5em; }
+
+/* What happens next */
+.next{ background:var(--esp); color:var(--cream); padding:4.5em 0 5em; }
+.next h2{ font-size:1.7em; font-weight:600; letter-spacing:-.035em; margin-bottom:1.6em; }
+.steps{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2em; counter-reset:s; }
+.steps li{ border-top:1px solid rgba(243,236,226,.2); padding-top:1.2em; counter-increment:s; }
+.steps li::before{ content:"0" counter(s); display:block; font-size:.85em; color:var(--sand); margin-bottom:.8em; }
+.steps strong{ display:block; font-size:1.15em; font-weight:600; letter-spacing:-.02em; margin-bottom:.4em; }
+.steps p{ opacity:.78; max-width:24em; }
+
+.foot{ background:var(--esp); color:var(--cream); padding:3em 0 2em; border-top:1px solid rgba(243,236,226,.14); }
+.foot-cols{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2em; padding-bottom:3em; }
+.foot .fh{ font-size:1em; font-weight:500; opacity:.7; margin-bottom:.8em; }
+.foot li{ padding:.1em 0; }
+.foot li a{ display:inline-block; padding:.35em 0; min-height:24px; text-decoration:none; }
+.foot li a:hover{ text-decoration:underline; }
+.foot-bottom{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:1em; font-size:.85em; opacity:.75; }
+
+@media (max-width:1024px){
+  .hero-grid{ grid-template-columns:1fr; gap:2.6em; }
+  h1{ max-width:none; }
+}
+@media (max-width:767px){
+  .wrap, .nav{ padding-left:1.2em; padding-right:1.2em; }
+  .nav nav{ gap:1em; font-size:.9em; }
+  .nav nav a:not(.nav-cta){ display:none; }
+  .hero{ padding:6em 0 3em; min-height:0; }
+  .hero-bg{ object-position:center top; }
+  .hero::before{ background:linear-gradient(rgba(34,23,15,.74), rgba(34,23,15,.88) 40%, rgba(34,23,15,.97)); }
+  .lede{ font-size:1.12em; }
+  .direct{ margin-top:1.8em; }
+  .card{ padding:1.5em 1.2em 1.3em; border-radius:.8em; }
+  .row{ grid-template-columns:1fr; gap:0; }
+  .steps, .foot-cols{ grid-template-columns:1fr; gap:1.6em; }
+  .next{ padding:3em 0 3.5em; }
+}
+@media (prefers-reduced-motion:reduce){ *{ transition:none !important; } }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": ["Organization","ProfessionalService"],
+   "@id": "https://devduostudio.com/#org",
+   "name": "DevDuo Studio",
+   "url": "https://devduostudio.com/",
+   "email": "devduostudio26@gmail.com",
+   "telephone": "+91-79809-37266",
+   "logo": {"@type": "ImageObject", "url": "https://devduostudio.com/apple-touch-icon.png", "width": 180, "height": 180},
+   "areaServed": {"@type": "Country", "name": "India"},
+   "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "devduostudio26@gmail.com", "telephone": "+91-79809-37266", "areaServed": "IN", "availableLanguage": "English"}
+  },
+  {
+   "@type": "ContactPage",
+   "@id": "https://devduostudio.com/contact.html#webpage",
+   "url": "https://devduostudio.com/contact.html",
+   "name": "Contact DevDuo Studio",
+   "description": "Tell DevDuo Studio about your website, custom software or automation project.",
+   "inLanguage": "en-IN",
+   "about": {"@id": "https://devduostudio.com/#org"}
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://devduostudio.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://devduostudio.com/contact.html"}
+   ]
+  }
+ ]
+}
+</script>
+<script src="/assets/js/consent.js" defer></script>
+<script src="/assets/js/contact.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#form">Skip to the form</a>
+<header class="nav">
+  <a class="logo" href="/">DevDuo Studio</a>
+  <nav aria-label="Main">
+    <a href="/#projects">Projects</a>
+    <a href="/#what-we-build">Services</a>
+    <a href="https://wa.me/917980937266" target="_blank" rel="noopener" class="nav-cta">WhatsApp us</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <img class="hero-bg" src="/images/cinema-qr-1-800.webp" srcset="/images/cinema-qr-1-480.webp 480w, /images/cinema-qr-1-800.webp 800w, /images/cinema-qr-1.webp 1040w" sizes="100vw" width="1040" height="660" alt="" fetchpriority="high" decoding="async">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Contact · DevDuo Studio, India</p>
+        <h1>Let's build what your business runs on.</h1>
+        <p class="lede">Tell us what takes too long by hand. A website, an ordering system like our cinema QR app, or an automation for the daily work. We read every message and reply ourselves.</p>
+        <div class="direct">
+          <a href="https://wa.me/917980937266" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg></span><span><small>WhatsApp, fastest</small><strong>+91 79809 37266</strong></span></a>
+          <a href="tel:+917980937266"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3.5h3.2l1.6 4.2-2 1.4a11 11 0 0 0 5.1 5.1l1.4-2 4.2 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5Z"/></svg></span><span><small>Call us</small><strong>+91 79809 37266</strong></span></a>
+          <a href="mailto:devduostudio26@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg></span><span><small>Email</small><strong>devduostudio26@gmail.com</strong></span></a>
+        </div>
+      </div>
+
+      <div class="card" id="form">
+        <div id="form-wrap">
+          <h2>Tell us about your project</h2>
+          <p class="sub">Takes about a minute. Fields marked <span class="req">*</span> are required.</p>
+          <form id="contact-form" action="https://formspree.io/f/xaeedagd" method="POST" novalidate>
+            <div class="row">
+              <div class="field"><label for="name">Your name <span class="req">*</span></label><input id="name" name="name" type="text" autocomplete="name" required maxlength="100"></div>
+              <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="150"></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="phone">Phone / WhatsApp</label>
+                <div class="phone">
+                  <select id="phone_code" name="phone_code" aria-label="Country code">
+                    <option value="+91" selected>+91</option><option value="+1">+1</option><option value="+44">+44</option><option value="+61">+61</option><option value="+971">+971</option><option value="+966">+966</option><option value="+974">+974</option><option value="+65">+65</option><option value="+977">+977</option><option value="+880">+880</option><option value="+94">+94</option><option value="+49">+49</option>
+                  </select>
+                  <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="15">
+                </div>
+              </div>
+              <div class="field"><label for="business">Your business</label><input id="business" name="business" type="text" maxlength="100" placeholder="Hotel, cinema, shop…"></div>
+            </div>
+            <div class="field"><label for="topic">What do you need? <span class="req">*</span></label>
+              <select id="topic" name="topic" required>
+                <option value="">Choose one</option>
+                <option value="Website design &amp; development" data-k="website">Website design &amp; development</option>
+                <option value="E-commerce website" data-k="ecommerce">E-commerce website</option>
+                <option value="Hotel &amp; resort website" data-k="hotel">Hotel &amp; resort website</option>
+                <option value="Cinema &amp; theatre software" data-k="cinema">Cinema &amp; theatre software</option>
+                <option value="Restaurant software" data-k="restaurant">Restaurant software</option>
+                <option value="Custom software / web app" data-k="custom">Custom software / web app</option>
+                <option value="Business automation &amp; AI" data-k="automation">Business automation &amp; AI</option>
+                <option value="Not sure yet" data-k="unsure">Not sure yet</option>
+              </select></div>
+            <div class="field"><label for="message">Tell us about it <span class="req">*</span></label><textarea id="message" name="message" rows="4" required maxlength="2000" placeholder="What do you do today, and what would you like to change?"></textarea></div>
+            <fieldset class="field chips"><legend class="lbl">Best way to reply</legend>
+              <label><input type="radio" name="reply_by" value="WhatsApp" checked><span>WhatsApp</span></label>
+              <label><input type="radio" name="reply_by" value="Email"><span>Email</span></label>
+              <label><input type="radio" name="reply_by" value="Phone call"><span>Phone call</span></label>
+            </fieldset>
+            <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <input type="hidden" name="_subject" value="New enquiry from devduostudio.com">
+            <input type="hidden" name="source" id="source" value="">
+            <input type="hidden" name="form_loaded_at" id="form_loaded_at" value="">
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAFtrmp6pINf6yLdD" data-theme="light" data-size="flexible"></div>
+            <button class="send" type="submit">Send message <span aria-hidden="true">→</span></button>
+            <p class="status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="fine">We use your details only to reply about your project. See our <a href="/privacy.html#contact">privacy policy</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="next" aria-labelledby="next-h">
+    <div class="wrap">
+      <h2 id="next-h">What happens after you send it</h2>
+      <ol class="steps">
+        <li><strong>We read it</strong><p>Both of us read your message and reply the way you chose, with any questions we have.</p></li>
+        <li><strong>A short chat</strong><p>A call or WhatsApp chat to see how your business works today and what slows it down.</p></li>
+        <li><strong>A clear plan and quote</strong><p>You get what we would build, how long it takes and what it costs, before any work starts.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><h3 class="fh">Services</h3><ul><li><a href="/services/website-design-development.html">Website Design &amp; Development</a></li><li><a href="/services/ecommerce-website-development.html">E-commerce Website Development</a></li><li><a href="/services/hotel-website-design.html">Hotel Website Design</a></li><li><a href="/services/cinema-theatre-software.html">Cinema &amp; Theatre Software</a></li><li><a href="/services/restaurant-software.html">Restaurant Software</a></li><li><a href="/services/custom-software-development.html">Custom Software &amp; Web Apps</a></li><li><a href="/services/business-automation.html">Business Automation &amp; AI</a></li></ul></div>
+      <div><h3 class="fh">Projects</h3><ul><li><a href="/projects/cinema-qr.html">Cinema QR Food Ordering</a></li><li><a href="/projects/hotel-mahal.html">Hotel Mahal</a></li><li><a href="/projects/saree-mall.html">Saree Mall</a></li><li><a href="/projects/restaurant-inventory.html">Restaurant Inventory &amp; Procurement</a></li><li><a href="/#projects">All projects</a></li></ul></div>
+      <div><h3 class="fh">Studio</h3><ul><li><a href="/">Home</a></li><li><a href="/#about">About us</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/privacy.html">Privacy &amp; cookies</a></li><li><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>DevDuo Studio · Shudh &amp; Ankita · Website design &amp; software development, India</span><span>est. 2026</span></div>
+  </div>
+</footer>
+</body>
+</html>

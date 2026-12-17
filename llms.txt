@@ -1,6 +1,6 @@
 # DevDuo Studio
 
-> Website design, custom software, web app development and business automation studio in India, run by Shudh and Ankita. We build websites for hotels, restaurants and businesses, in-seat food ordering software for cinemas, restaurant inventory software, custom web apps and n8n/AI automation, then host and maintain them. Contact: devduostudio26@gmail.com, phone and WhatsApp +91 79809 37266
+> Website design, custom software, web app development and business automation studio in India, run by Shudh and Ankita. We build websites for hotels, restaurants and businesses, in-seat food ordering software for cinemas, restaurant inventory software, custom web apps and n8n/AI automation, then host and maintain them. Contact: https://devduostudio.com/contact.html (form), devduostudio26@gmail.com, phone and WhatsApp +91 79809 37266
 
 ## Services
 - [Website Design & Development](https://devduostudio.com/services/website-design-development.html): Website design company in India: web design services for hotels, restaurants, shops and startups. Fast, mobile-first, SEO-ready, hosted and maintained.
