@@ -16,7 +16,7 @@ window.initHeroVisual = function (opt) {
   }
   if (opt.reduce) { nums.forEach(function (el) { el.textContent = (el.getAttribute('data-prefix') || '') + fmt(+el.getAttribute('data-count')); }); return; }
   var onScreen = true;
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { onScreen = en[0].isIntersecting; }).observe(stage);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { onScreen = en[0].isIntersecting; stage.classList.toggle('is-off', !onScreen); }).observe(stage);
   function live() { return onScreen && !document.hidden; }
   setTimeout(run, 900); setInterval(function () { if (live()) run(); }, 6000);
   var m = 41; setInterval(function () { if (!live()) return; m = (m + 1) % 60; clock.textContent = '09:' + (m < 10 ? '0' : '') + m; }, 6000);
@@ -109,15 +109,20 @@ window.initHeroVisual = function (opt) {
   window.addEventListener('resize', function () { if (window.innerWidth > 767) closeMenu(); });
 
   /* ---------- nav colour follows whatever is underneath ---------- */
-  var nav = $('.nav');
+  /* Finds the colour zone under the nav from the zones' positions: the last zone in page order
+     that covers the nav line wins (same result as hit-testing, which was the costliest
+     work on every scroll frame on phones). Styles are written only when they change. */
+  var nav = $('.nav'), navZones = $$('[data-nav-zone]'), navLast = '';
   function navColor() {
     if (!nav || menuOpen) return;
-    var y = nav.offsetHeight / 2, els = document.elementsFromPoint(window.innerWidth / 2, y);
-    for (var i = 0; i < els.length; i++) {
-      var el = els[i];
-      if (el.closest('.nav, .nav-mobile, .reels-modal-wrap')) continue;
-      var z = el.closest('[data-nav-zone]');
-      if (z) { var cs = getComputedStyle(z); nav.style.color = cs.color; nav.style.setProperty('--nav-bg', cs.backgroundColor); return; }
+    var y = nav.offsetHeight / 2, x = window.innerWidth / 2;
+    for (var i = navZones.length - 1; i >= 0; i--) {
+      var z = navZones[i], r = z.getBoundingClientRect();
+      if (r.height > 0 && r.top <= y && r.bottom > y && r.left <= x && r.right > x) {
+        var cs = getComputedStyle(z), key = cs.color + '|' + cs.backgroundColor;
+        if (key !== navLast) { navLast = key; nav.style.color = cs.color; nav.style.setProperty('--nav-bg', cs.backgroundColor); }
+        return;
+      }
     }
   }
   var navTick = false;
@@ -236,9 +241,11 @@ window.initHeroVisual = function (opt) {
     /* marquees: endless, linear */
     safe('marquee', function () {
       $$('.marquee').forEach(function (box) {
-        var tws = [gsap.to($$('[data-marquee]', box), { xPercent: -100, ease: 'none', duration: 40, repeat: -1 })];
-        $$('.mark', box).forEach(function (m) { tws.push(gsap.to(m, { rotation: 360, ease: 'none', duration: 12, repeat: -1 })); });
-        ScrollTrigger.create({ trigger: box, start: 'top bottom', end: 'bottom top', onToggle: function (self) { tws.forEach(function (t) { self.isActive ? t.play() : t.pause(); }); } });
+        /* start paused: they only run while the strip is on screen */
+        var tws = [gsap.to($$('[data-marquee]', box), { xPercent: -100, ease: 'none', duration: 40, repeat: -1, paused: true })];
+        $$('.mark', box).forEach(function (m) { tws.push(gsap.to(m, { rotation: 360, ease: 'none', duration: 12, repeat: -1, paused: true })); });
+        var st = ScrollTrigger.create({ trigger: box, start: 'top bottom', end: 'bottom top', onToggle: function (self) { tws.forEach(function (t) { self.isActive ? t.play() : t.pause(); }); } });
+        if (st.isActive) tws.forEach(function (t) { t.play(); });
       });
     });
 
@@ -247,15 +254,17 @@ window.initHeroVisual = function (opt) {
       $$('[data-tr-marquee]').forEach(function (row) {
         var panels = $$('.logo-panel', row), dir = row.hasAttribute('data-reverse') ? 1 : -1;
         var dur = panels[0].offsetWidth / 60;
-        var tl = gsap.timeline({ repeat: -1, onReverseComplete: function () { tl.progress(1); } });
-        ScrollTrigger.create({ trigger: row, start: 'top bottom', end: 'bottom top', onToggle: function (self) { self.isActive ? tl.resume() : tl.pause(); } });
+        /* start paused: the row only moves while it is on screen */
+        var tl = gsap.timeline({ repeat: -1, paused: true, onReverseComplete: function () { tl.progress(1); } });
+        var rowST = ScrollTrigger.create({ trigger: row, start: 'top bottom', end: 'bottom top', onToggle: function (self) { self.isActive ? tl.resume() : tl.pause(); } });
         tl.fromTo(panels, { xPercent: dir === -1 ? 0 : -100 }, { xPercent: dir === -1 ? -100 : 0, ease: 'none', duration: dur });
+        if (rowST.isActive) tl.resume();
         var base = 1, speed = { v: 1 }, paused = false;
         ScrollTrigger.create({
           trigger: 'body', start: 'top top', end: 'bottom bottom',
           onUpdate: function (self) {
-            if (paused) return;
             base = self.direction;
+            if (paused || !rowST.isActive) return; /* row off screen: no speed tweens while scrolling */
             var v = gsap.utils.clamp(-14, 14, self.getVelocity() * 0.006);
             speed.v = v || base;
             gsap.to(speed, { v: base, duration: 0.6, overwrite: true, onUpdate: function () { tl.timeScale(speed.v); } });

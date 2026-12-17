@@ -638,8 +638,12 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 .d-nav{ padding:.55em .7em; border-radius:.4em; opacity:.65; }
 .d-nav.on{ background:rgba(216,186,138,.18); opacity:1; color:#D8BA8A; }
 .d-auto{ margin-top:auto; display:flex; align-items:center; gap:.5em; font-size:.85em; opacity:.85; }
-.d-pulse{ width:.6em; height:.6em; border-radius:50%; background:#8FBF7A; box-shadow:0 0 0 0 rgba(143,191,122,.6); animation:dPulse 1.8s infinite; }
-@keyframes dPulse{ 70%{ box-shadow:0 0 0 .7em rgba(143,191,122,0); } 100%{ box-shadow:0 0 0 0 rgba(143,191,122,0); } }
+.d-pulse{ position:relative; width:.6em; height:.6em; border-radius:50%; background:#8FBF7A; }
+/* the ring scales on the GPU (transform + opacity) instead of repainting a box-shadow every frame */
+.d-pulse::after{ content:""; position:absolute; inset:0; border-radius:50%; background:rgba(143,191,122,.6); animation:dPulse 1.8s infinite; }
+@keyframes dPulse{ 0%{ transform:scale(1); opacity:1; } 70%,100%{ transform:scale(3.3); opacity:0; } }
+/* hero dashboard off screen: stop its loops so scrolling gets the whole CPU */
+.dash.is-off, .dash.is-off *, .dash.is-off *::after{ animation-play-state:paused !important; }
 .d-main{ padding:1.6em 1.8em; display:flex; flex-direction:column; gap:1.1em; min-width:0; }
 .d-top{ display:flex; justify-content:space-between; align-items:center; }
 .d-h{ font-size:1.6em; font-weight:700; letter-spacing:-.03em; }
