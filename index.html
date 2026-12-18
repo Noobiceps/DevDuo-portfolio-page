@@ -711,8 +711,11 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 @keyframes dd-show{ to{ visibility:visible; } }
 html.js:not(.no-gsap) [data-hero-head], html.js:not(.no-gsap) [data-hero-text]{ visibility:hidden; animation:dd-show 0s .9s forwards; }
 html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibility:visible; animation:none; }
-/* phones: show the headline at first paint (it is the largest element, so it sets page-speed scores); site.js skips its letter animation there */
-@media (max-width:767px){ html.js:not(.no-gsap) [data-hero-head]{ visibility:visible; animation:none; } }
+/* phones: show the headline at first paint (it is the largest element, so it sets page-speed scores); site.js skips its letter animation there.
+   Instead a light CSS slide-up runs from the first frame: the text is never fully hidden, so it still counts as painted straight away */
+@keyframes dd-head-rise{ from{ opacity:.25; transform:translateY(.32em); } to{ opacity:1; transform:none; } }
+@media (max-width:767px){ html.js:not(.no-gsap) [data-hero-head]{ visibility:visible; animation:dd-head-rise .9s cubic-bezier(.16,1,.3,1) both; } }
+@media (max-width:767px) and (prefers-reduced-motion:reduce){ html.js:not(.no-gsap) [data-hero-head]{ animation:none; } }
 
 /* ---------- what we build (service pages) ---------- */
 .svc{ background:var(--cream); color:var(--esp); padding:8em 0 6em; }
