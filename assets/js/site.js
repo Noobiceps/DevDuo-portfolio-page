@@ -131,6 +131,16 @@ window.initHeroVisual = function (opt) {
   if (lenis) lenis.on('scroll', queueNav);
   window.addEventListener('resize', queueNav);
 
+  /* ---------- project filter: All / Websites / Software / Automation ---------- */
+  $$('.proj-filter button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-f');
+      $$('.proj-filter button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      $$('.work-item').forEach(function (it) { it.hidden = f !== 'all' && it.getAttribute('data-k') !== f; });
+      if (window.ScrollTrigger) ScrollTrigger.refresh();   /* the page got shorter or longer */
+    });
+  });
+
   /* ---------- copy email ---------- */
   $$('[data-copy]').forEach(function (b) {
     var label = b.textContent, t;
@@ -249,34 +259,6 @@ window.initHeroVisual = function (opt) {
       });
     });
 
-    /* tool rows: speed up with scroll speed, follow scroll direction, pause on hover */
-    safe('tool marquee', function () {
-      $$('[data-tr-marquee]').forEach(function (row) {
-        var panels = $$('.logo-panel', row), dir = row.hasAttribute('data-reverse') ? 1 : -1;
-        var dur = panels[0].offsetWidth / 60;
-        /* start paused: the row only moves while it is on screen */
-        var tl = gsap.timeline({ repeat: -1, paused: true, onReverseComplete: function () { tl.progress(1); } });
-        var rowST = ScrollTrigger.create({ trigger: row, start: 'top bottom', end: 'bottom top', onToggle: function (self) { self.isActive ? tl.resume() : tl.pause(); } });
-        tl.fromTo(panels, { xPercent: dir === -1 ? 0 : -100 }, { xPercent: dir === -1 ? -100 : 0, ease: 'none', duration: dur });
-        if (rowST.isActive) tl.resume();
-        var base = 1, speed = { v: 1 }, paused = false;
-        ScrollTrigger.create({
-          trigger: 'body', start: 'top top', end: 'bottom bottom',
-          onUpdate: function (self) {
-            base = self.direction;
-            if (paused || !rowST.isActive) return; /* row off screen: no speed tweens while scrolling */
-            var v = gsap.utils.clamp(-14, 14, self.getVelocity() * 0.006);
-            speed.v = v || base;
-            gsap.to(speed, { v: base, duration: 0.6, overwrite: true, onUpdate: function () { tl.timeScale(speed.v); } });
-          }
-        });
-        if (window.matchMedia('(pointer: fine)').matches) {
-          row.addEventListener('mouseenter', function () { paused = true; gsap.to(speed, { v: 0, duration: 0.5, onUpdate: function () { tl.timeScale(speed.v); } }); });
-          row.addEventListener('mouseleave', function () { paused = false; gsap.to(speed, { v: base, duration: 0.5, onUpdate: function () { tl.timeScale(speed.v); } }); });
-        }
-      });
-    });
-
     /* projects: sand -> espresso, title shrinks from 1.75x */
     safe('work section', function () {
       var sec = $('.work'), block = $('.work-head-block'), headWrap = $('.work-head-wrap');
@@ -348,32 +330,8 @@ window.initHeroVisual = function (opt) {
       });
     });
 
-    /* tech stack: giant letters fly in from below while sliding sideways; cards rise one after another */
-    safe('stack section', function () {
-      var sec = $('.service'), text = $('.service-text', sec);
-      var split = SplitText.create(text, { type: 'chars', charsClass: 'char' });
-      mm.add('(min-width: 768px)', function () {
-        gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 80%', end: 'bottom top', scrub: 1 } })
-          .fromTo($('.service-head', sec), { x: '50vw' }, { x: '-80vw', ease: 'none' });
-        gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 80%', end: 'bottom bottom', scrub: 1 } })
-          .from(split.chars, { y: '75svh', scale: 1.5, stagger: { each: 0.3 } });
-        gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 1 } })
-          .fromTo($$('.service-item', sec), { y: '100svh' }, { y: '0svh', stagger: 0.2, ease: 'none' });
-      });
-      mm.add('(max-width: 767px)', function () {
-        gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 80%', end: 'bottom top', scrub: 1 } })
-          .fromTo($('.service-head', sec), { x: '60vw' }, { x: '-140vw', ease: 'none' });
-        gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 80%', end: 'top 20%', scrub: 1 } })
-          .from(split.chars, { y: '30vh', scale: 1.5, stagger: { each: 0.3 } });
-        $$('.service-item', sec).forEach(function (c) {
-          gsap.from(c, { y: '3em', opacity: 0, duration: 1, ease: 'primaryOut', scrollTrigger: { trigger: c, start: 'top 90%' } });
-        });
-      });
-    });
-
-    /* cards on the websites section rise in */
-    safe('plan cards', function () {
-      gsap.from($$('.plan-item'), { y: '6em', opacity: 0, duration: 1.25, ease: 'primaryOut', stagger: { amount: 0.4 }, scrollTrigger: { trigger: '.plan-content', start: 'top 85%' } });
+    /* how-we-work numbers, reviews (when present) and footer columns rise in */
+    safe('rise in', function () {
       gsap.from($$('.step-item .n'), { opacity: 0, x: '-1em', duration: 1, stagger: 0.15, ease: 'primaryOut', scrollTrigger: { trigger: '.step-content', start: 'top 80%' } });
       if ($$('.partner-item').length) gsap.from($$('.partner-item'), { y: '2.5em', opacity: 0, duration: 1.1, stagger: 0.08, ease: 'primaryOut', scrollTrigger: { trigger: '.partner-list', start: 'top 85%' } });
       gsap.from($$('.footer-links > div'), { y: '2em', opacity: 0, duration: 1.1, stagger: 0.1, ease: 'primaryOut', scrollTrigger: { trigger: '.footer-links', start: 'top 90%' } });

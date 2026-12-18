@@ -525,38 +525,9 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 .flow b{ font-weight:600; font-size:.75em; letter-spacing:.1em; padding:.4em .7em; border-radius:999px; background:var(--esp); color:var(--sand); }
 .flow span{ opacity:.5; font-size:.8em; align-self:center; }
 
-/* ---------- 5) TECH STACK (letters fly in, cards rise) ---------- */
-.service{ background:var(--cream); color:var(--esp); height:300vh; }
-.service-block{ position:sticky; top:0; height:100vh; display:flex; flex-direction:column; justify-content:center; overflow:clip; }
-.service-label{ position:absolute; top:5.5em; left:2.5em; right:2.5em; }
-.service-wrapper{ position:relative; }
-.service-head{ position:absolute; left:0; top:50%; transform:translateY(-50%); z-index:0; pointer-events:none; }
-.service-text{ font-size:17em; font-weight:700; text-transform:uppercase; letter-spacing:-.05em; line-height:.85; white-space:nowrap; }
-.service-text .char{ display:inline-block; }
-.service-content{ position:relative; z-index:1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5em; }
-.service-item{ background:var(--card); border-radius:.35em; padding:2em; min-height:31em; box-shadow:0 2em 4em -3em rgba(34,23,15,.35); }
-.service-item .k{ opacity:.8; font-size:.9em; }
-.service-item h3{ font-size:2.6em; font-weight:500; letter-spacing:-.04em; line-height:1; margin:.35em 0 1.1em; }
 
-/* ---------- 6) WEBSITES (plan cards) + HOW WE WORK (steps) ---------- */
+/* ---------- HOW WE WORK (steps) ---------- */
 .section-group{ position:relative; background:var(--card); }
-.plan{ background:var(--card); color:var(--esp); padding:8em 0 5em; }
-.plan-top{ display:grid; grid-template-columns:1fr 1fr; gap:2.5em; align-items:end; margin:3em 0 3.5em; }
-.plan-top .stackline{ display:flex; flex-wrap:wrap; gap:.45em; }
-.plan-content{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5em; }
-.plan-item{ display:flex; flex-direction:column; background:var(--cream); border-radius:.35em; padding:1.5em; transition:transform .8s var(--ease), box-shadow .8s var(--ease); }
-.plan-item:hover{ transform:translateY(-.5em); box-shadow:0 2.5em 4em -3em rgba(34,23,15,.45); }
-.plan-item-head{ display:flex; justify-content:space-between; align-items:center; gap:1em; }
-.plan-name{ font-size:3.1em; font-weight:500; letter-spacing:-.045em; line-height:1; margin:.45em 0 .35em; }
-.plan-name a{ background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat; transition:background-size .8s var(--ease); }
-.plan-name a:hover{ background-size:100% 2px; }
-.plan-shot{ position:relative; aspect-ratio:1600/909; overflow:hidden; border-radius:.3em; background:var(--cream-2); margin:.6em 0 1.1em; cursor:pointer; display:block; }
-.plan-shot img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease); }
-.plan-shot:hover img{ transform:scale(1.04); }
-.plan-shot .cap{ position:absolute; left:.7em; bottom:.7em; z-index:2; font-size:.72em; letter-spacing:.14em; text-transform:uppercase; background:rgba(34,23,15,.75); color:var(--sand); padding:.35em .7em; border-radius:999px; }
-.plan-desc{ opacity:.7; line-height:1.45; }
-.plan-item .checks{ margin:1.2em 0 1.6em; border-top:1px solid var(--line); padding-top:.8em; }
-.plan-item .btn-pill{ margin-top:auto; width:100%; }
 .step{ background:var(--card); color:var(--esp); padding:4em 0 9em; }
 .step-main{ display:grid; grid-template-columns:1fr 1fr; gap:2.5em; margin-top:3em; }
 .step-content{ border-top:1px solid var(--line); }
@@ -565,7 +536,7 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 .step-item h3{ font-size:1.35em; font-weight:600; letter-spacing:-.02em; margin-bottom:.55em; }
 .step-item p{ opacity:.68; line-height:1.5; max-width:36em; }
 
-/* ---------- 7) CLIENT REVIEWS + TOOLS ---------- */
+/* ---------- CLIENT REVIEWS (section hidden until real quotes are in) ---------- */
 .review{ background:var(--cream-2); color:var(--esp); padding:8em 0 7em; overflow:clip; }
 .review-head{ margin:.45em 0 .5em; }
 .partner-list{ border-bottom:1px solid var(--line); }
@@ -587,14 +558,6 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
 .partner-inner .lbl{ grid-column:2; opacity:.6; }
 .partner-inner blockquote{ grid-column:3 / 5; font-size:1.7em; line-height:1.25; letter-spacing:-.025em; }
 .no-gsap .partner-item:not(.active) .partner-item-content{ display:none; }
-.tools{ margin-top:6em; }
-.tools .section-nav{ margin-bottom:1.6em; }
-.logo-rows{ display:flex; flex-direction:column; gap:1em; }
-.logo-row{ display:flex; overflow:clip; }
-.logo-panel{ flex:none; display:flex; gap:1em; padding-right:1em; }
-.logo-tile{ flex:none; width:13em; height:7em; border-radius:.3em; background:var(--card); display:flex; align-items:center; justify-content:center; gap:.6em; font-weight:600; font-size:1.05em; letter-spacing:-.01em; transition:background-color .4s, color .4s; }
-.logo-tile i{ width:1.9em; height:1.9em; border-radius:50%; background:var(--brown); color:var(--sand); display:grid; place-items:center; font-style:normal; font-size:.75em; }
-.logo-tile:hover{ background:var(--esp); color:var(--cream); }
 
 /* ---------- 8) FOOTER ---------- */
 .footer{ background:var(--cream); color:var(--esp); min-height:100vh; display:flex; flex-direction:column; justify-content:space-between; padding-top:6em; overflow:clip; }
@@ -721,17 +684,8 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
   .heading-img-wrap{ font-size:3.3em; }
   .branding-content{ position:static; grid-template-columns:1fr; gap:2em; }
 
-  .service{ height:auto; padding:6em 0 5em; }
-  .service-block{ position:relative; height:auto; overflow:visible; }
-  .service-label{ position:relative; top:auto; left:auto; right:auto; padding:0 1.25em; margin-bottom:2em; }
-  .service-head{ position:relative; top:auto; transform:none; margin-bottom:1.5em; }
-  .service-text{ font-size:6.5em; }
-  .service-content{ grid-template-columns:1fr; }
-  .service-item{ min-height:0; }
 
-  .plan{ padding:5em 0 3em; }
-  .plan-top, .step-main{ grid-template-columns:1fr; gap:1.25em; }
-  .plan-content{ grid-template-columns:1fr; }
+  .step-main{ grid-template-columns:1fr; gap:1.25em; }
   .step{ padding:3em 0 5em; }
 
   .review{ padding:5em 0; }
@@ -740,7 +694,6 @@ a:hover > .roll > span, button:hover > .roll > span, a:focus-visible > .roll > s
   .client-sub{ display:block !important; }
   .partner-inner .lbl{ grid-column:2; }
   .partner-inner blockquote{ grid-column:2 / 4; font-size:1.3em; }
-  .logo-tile{ width:9em; height:5em; font-size:.95em; }
 
   .footer{ min-height:auto; padding-top:4em; }
   .footer-main{ grid-template-columns:1fr; padding:2em 1.25em; gap:3em; }
@@ -796,6 +749,36 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
 @media (prefers-reduced-motion: reduce){
   *, *::before, *::after{ animation:none !important; transition:none !important; }
 }
+
+/* ===== HOME LAYOUT (Dec 2026): project filter, compact phone cards, built-with line, contact button ===== */
+.proj-filter{ display:flex; flex-wrap:wrap; gap:.5em; margin:0 0 2.5em; }
+.proj-filter button{ font:inherit; font-size:.95em; min-height:42px; padding:0 1.2em; border-radius:999px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; opacity:.8; }
+.proj-filter button[aria-pressed="true"]{ background:currentColor; opacity:1; }
+.proj-filter button[aria-pressed="true"]{ background:var(--esp); color:var(--cream); border-color:var(--esp); }
+.work[style*="rgb(34, 23, 15)"] .proj-filter button[aria-pressed="true"]{ background:var(--sand); color:var(--esp); border-color:var(--sand); }
+.work-item[hidden]{ display:none; }
+.built-with{ margin-top:1.4em; font-size:.85em; opacity:.75; max-width:34em; }
+.built-with b{ font-weight:600; }
+.cta-big{ display:inline-flex; align-items:center; min-height:3.2em; padding:0 1.6em; border-radius:999px; background:var(--sand); color:var(--esp); font-weight:500; }
+@media (max-width:767px){
+  .svc-grid{ grid-template-columns:1fr 1fr !important; gap:.7em !important; }
+  .svc-card{ min-height:0 !important; padding:1.1em !important; gap:.5em !important; }
+  .svc-card p{ display:none; }
+  .svc-card h3{ font-size:1.1em !important; }
+  .work-head-block{ height:75vh !important; }
+  .work-content{ gap:1.4em !important; }
+  .work-item{ display:grid !important; grid-template-columns:8.5em 1fr; column-gap:1em; align-items:start; }
+  .work-item .work-img-wrap{ grid-column:1; grid-row:1 / span 3; aspect-ratio:4/3; }
+  .work-item-head, .work-desc, .work-meta{ grid-column:2; }
+  .work-item-head{ flex-direction:column; gap:.15em; margin:0; }
+  .work-item-head .yr{ font-size:.78em; order:-1; white-space:normal; }
+  .work-item-head h3{ font-size:1.02em; line-height:1.2; }
+  .work-desc{ margin-top:.3em; font-size:.84em; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .work-meta{ margin-top:.3em; }
+  .work-meta .tag{ display:none; }
+  .work-links{ margin-top:0; gap:.2em 1em; }
+  .work-links .btn-link{ font-size:.85em; }
+}
 </style>
 </head>
 <body>
@@ -805,20 +788,20 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
 <header class="nav">
   <a class="nav-logo" href="#top" aria-label="DevDuo Studio, back to top">DevDuo Studio</a>
   <nav class="nav-links" aria-label="Main">
-    <a class="nav-link" href="#about"><span class="roll"><span>About</span><span aria-hidden="true">About</span></span></a>
+    <a class="nav-link" href="#services"><span class="roll"><span>Services</span><span aria-hidden="true">Services</span></span></a>
     <a class="nav-link" href="#projects"><span class="roll"><span>Projects</span><span aria-hidden="true">Projects</span></span></a>
-    <a class="nav-link" href="#automation"><span class="roll"><span>Automation</span><span aria-hidden="true">Automation</span></span></a>
-    <a class="nav-link" href="#what-we-build"><span class="roll"><span>Services</span><span aria-hidden="true">Services</span></span></a>
+    <a class="nav-link" href="#how-we-work"><span class="roll"><span>How we work</span><span aria-hidden="true">How we work</span></span></a>
+    <a class="nav-link" href="#about"><span class="roll"><span>About</span><span aria-hidden="true">About</span></span></a>
     <a class="nav-link" href="/contact.html"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
   </nav>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-mobile"><span class="menu-label">Menu</span><i aria-hidden="true"></i></button>
 </header>
 <div class="nav-mobile" id="nav-mobile" inert>
   <nav class="m-links" aria-label="Mobile">
-    <div class="m-item"><a class="m-link" href="#about">About <small>01</small></a></div>
+    <div class="m-item"><a class="m-link" href="#services">Services <small>01</small></a></div>
     <div class="m-item"><a class="m-link" href="#projects">Projects <small>02</small></a></div>
-    <div class="m-item"><a class="m-link" href="#automation">Automation <small>03</small></a></div>
-    <div class="m-item"><a class="m-link" href="#what-we-build">Services <small>04</small></a></div>
+    <div class="m-item"><a class="m-link" href="#how-we-work">How we work <small>03</small></a></div>
+    <div class="m-item"><a class="m-link" href="#about">About <small>04</small></a></div>
     <div class="m-item"><a class="m-link" href="/contact.html">Contact <small>05</small></a></div>
   </nav>
   <div class="m-foot"><div><span>DevDuo Studio, est. 2026</span><a href="mailto:devduostudio26@gmail.com">devduostudio26@gmail.com</a><a href="https://wa.me/917980937266" target="_blank" rel="noopener">WhatsApp +91 79809 37266</a></div></div>
@@ -888,12 +871,169 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
       <div class="hero-content">
         <p class="text-48 hero-lede" data-hero-text>We build custom web apps and automation for businesses, designed around how each business actually works.</p>
         <div class="hero-btn-group">
-          <a class="btn-link" href="#about" data-hero-btn>About us<span class="btn-ic"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span></a>
+          <a class="btn-link" href="#services" data-hero-btn>What we build<span class="btn-ic"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span></a>
           <a class="btn-link" href="/contact.html" data-hero-btn>Let's talk<span class="btn-ic"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span></a>
         </div>
       </div>
     </div>
   </header>
+
+  <!-- ================= WHAT WE BUILD (each opens its own page in a new tab) ================= -->
+  <section class="section svc" id="services" data-overlap-previous data-nav-zone>
+    <div class="container">
+      <div class="section-nav"><div>*Services</div><div class="r"><span>What we build</span><span>India</span></div></div>
+      <div class="svc-top">
+        <h2 class="h2">Websites,<br>apps &amp;<br>automation.</h2>
+        <p class="text-24">Websites, software and automation for hotels, restaurants, cinemas, shops and growing businesses across India.</p>
+      </div>
+      <div class="svc-grid">
+          <a class="svc-card" href="services/website-design-development.html" target="_blank" rel="noopener"><span class="k">(01)</span><h3>Website design & development</h3><p>Fast, mobile-first business websites that are easy to find on Google.</p><span class="go">Learn more ↗</span></a>
+          <a class="svc-card" href="services/ecommerce-website-development.html" target="_blank" rel="noopener"><span class="k">(02)</span><h3>E-commerce websites</h3><p>Online stores with collections, product pages, a bag and checkout, or built on Shopify.</p><span class="go">Learn more ↗</span></a>
+          <a class="svc-card" href="services/hotel-website-design.html" target="_blank" rel="noopener"><span class="k">(03)</span><h3>Hotel & resort websites</h3><p>Rooms, banquet, gallery, WhatsApp and enquiry buttons that bring direct bookings.</p><span class="go">Learn more ↗</span></a>
+          <a class="svc-card" href="services/cinema-theatre-software.html" target="_blank" rel="noopener"><span class="k">(04)</span><h3>Cinema & theatre software</h3><p>In-seat QR food ordering, online payment, kitchen screens and GST invoices.</p><span class="go">Learn more ↗</span></a>
+          <a class="svc-card" href="services/restaurant-software.html" target="_blank" rel="noopener"><span class="k">(05)</span><h3>Restaurant software</h3><p>Inventory, vendor ledger, kitchen issue and waste tracking for one or many outlets.</p><span class="go">Learn more ↗</span></a>
+          <a class="svc-card" href="services/custom-software-development.html" target="_blank" rel="noopener"><span class="k">(06)</span><h3>Custom software & web apps</h3><p>Dashboards and tools built around how your business actually works.</p><span class="go">Learn more ↗</span></a>
+          <a class="svc-card" href="services/business-automation.html" target="_blank" rel="noopener"><span class="k">(07)</span><h3>Business automation & AI</h3><p>n8n workflows, reminders and AI helpers that do the repetitive work for you.</p><span class="go">Learn more ↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3) PROJECTS (sand -> espresso while scrolling) ================= -->
+  <section class="section work" id="projects" data-overlap-previous data-nav-zone>
+    <div class="container">
+      <div class="work-head-block">
+        <div class="work-head">
+          <div class="section-nav"><div>*Projects</div><div class="r"><span>Websites, software &amp; automation</span><span>2026</span></div></div>
+          <div class="work-head-wrap"><h2 class="h2">Our<br>work<br>(2026)</h2></div>
+        </div>
+      </div>
+
+      <div class="proj-filter" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true" data-f="all">All</button><button type="button" aria-pressed="false" data-f="web">Websites</button><button type="button" aria-pressed="false" data-f="soft">Software</button><button type="button" aria-pressed="false" data-f="auto">Automation</button></div>
+      <div class="work-content">
+        <!-- Cinema QR: screenshots from the built-in demo data -->
+        <article class="work-item big" data-k="soft">
+          <div class="work-item-head"><h3 class="fw-b">Cinema QR Food Ordering</h3><span class="yr">2026 · Cinema software</span></div>
+          <a class="work-img-wrap" href="projects/cinema-qr.html" target="_blank" rel="noopener" aria-label="Open the Cinema QR Food Ordering project page in a new tab">
+            <span class="work-img-content"><img src="images/cinema-qr-1-800.webp" srcset="images/cinema-qr-1-480.webp 480w, images/cinema-qr-1-800.webp 800w, images/cinema-qr-1.webp 1040w" sizes="(max-width:767px) 92vw, 46vw" width="1040" height="660" loading="lazy" decoding="async" alt="Cinema QR food ordering on a phone: seat menu, cart with GST and payment done (demo data)"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Cinema QR</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">Guests scan the QR on their seat, order snacks and pay by UPI; the kitchen gets a live order board and owners get reports and GST invoices.</p>
+          <div class="work-meta"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Razorpay</span><span class="work-links"><a class="btn-link" href="projects/cinema-qr.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <article class="work-item big" data-k="web">
+          <div class="work-item-head"><h3 class="fw-b">Hotel Mahal</h3><span class="yr">2026 · Hotel website</span></div>
+          <a class="work-img-wrap" href="projects/hotel-mahal.html" target="_blank" rel="noopener" aria-label="Open the Hotel Mahal project page in a new tab">
+            <span class="work-img-content"><img src="images/tour-hotel-mahal-1-800.webp" srcset="images/tour-hotel-mahal-1-480.webp 480w, images/tour-hotel-mahal-1-800.webp 800w, images/tour-hotel-mahal-1.webp 1600w" sizes="(max-width:767px) 92vw, 46vw" width="1600" height="909" loading="lazy" decoding="async" alt="Hotel Mahal website: Welcome"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Hotel Mahal</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">A website for a hotel in Chinsurah, Hooghly — rooms, restaurant and banquet hall with a photo gallery, plus enquiry and WhatsApp buttons.</p>
+          <div class="work-meta"><span class="tag">Website</span><span class="tag">Live</span><span class="work-links"><a class="btn-link" href="https://hotelmahal.in/" target="_blank" rel="noopener">Visit site ↗</a><a class="btn-link" href="projects/hotel-mahal.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <!-- Saree Mall: demo e-commerce store -->
+        <article class="work-item big" data-k="web">
+          <div class="work-item-head"><h3 class="fw-b">Saree Mall</h3><span class="yr">2026 · E-commerce website</span></div>
+          <a class="work-img-wrap" href="projects/saree-mall.html" target="_blank" rel="noopener" aria-label="Open the Saree Mall project page in a new tab">
+            <span class="work-img-content"><img src="images/saree-mall-1-800.webp" srcset="images/saree-mall-1-480.webp 480w, images/saree-mall-1-800.webp 800w, images/saree-mall-1.webp 1040w" sizes="(max-width:767px) 92vw, 46vw" width="1040" height="660" loading="lazy" decoding="async" alt="Saree Mall e-commerce website: festive home page with shop menu, search, wishlist and bag"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Saree Mall</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">A saree boutique's online store: collections with filters, product pages with blouse options, a bag with coupons and a quick checkout.</p>
+          <div class="work-meta"><span class="tag">E-commerce</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span><span class="work-links"><a class="btn-link" href="https://ankitaprasad1480-coder.github.io/Saree_Mall_Demo/" target="_blank" rel="noopener">View demo store ↗</a><a class="btn-link" href="projects/saree-mall.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <!-- Restaurant Inventory: not linked (live system for a working restaurant). Real screenshots, phone numbers blurred. -->
+        <article class="work-item big" data-k="soft">
+          <div class="work-item-head"><h3 class="fw-b">Restaurant Inventory &amp; Procurement</h3><span class="yr">2026 · Live app</span></div>
+          <a class="work-img-wrap" href="projects/restaurant-inventory.html" target="_blank" rel="noopener" aria-label="Open the Restaurant Inventory project page in a new tab">
+            <span class="work-img-content"><img src="images/restaurant-inventory-intro-800.webp" srcset="images/restaurant-inventory-intro-480.webp 480w, images/restaurant-inventory-intro-800.webp 800w, images/restaurant-inventory-intro.webp 1040w" sizes="(max-width:767px) 92vw, 46vw" width="1040" height="660" loading="lazy" decoding="async" alt="Restaurant Inventory app: the ten modules - dashboard, items, vendors, incoming stock, kitchen issue, waste, vendor payment, ledger, deleted items and CSV import - for multiple outlets"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Restaurant Inventory</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">Multi-outlet stock, kitchen issues, waste and a vendor ledger with running due balances, plus Excel import — live on an AWS server for a working restaurant.</p>
+          <div class="work-meta"><span class="tag">Node</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="tag">AWS EC2</span><span class="work-links"><a class="btn-link" href="projects/restaurant-inventory.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <article class="work-item" data-k="web">
+          <div class="work-item-head"><h3 class="fw-b">Hotel Red Velvet</h3><span class="yr">2026 · Hotel website</span></div>
+          <a class="work-img-wrap" href="projects/hotel-red-velvet.html" target="_blank" rel="noopener" aria-label="Open the Hotel Red Velvet project page in a new tab">
+            <span class="work-img-content"><img src="images/tour-hotel-red-velvet-1-800.webp" srcset="images/tour-hotel-red-velvet-1-480.webp 480w, images/tour-hotel-red-velvet-1-800.webp 800w, images/tour-hotel-red-velvet-1.webp 1600w" sizes="(max-width:767px) 92vw, 23vw" width="1600" height="909" loading="lazy" decoding="async" alt="Hotel Red Velvet website: Welcome"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Hotel Red Velvet</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">A website for a hotel in Garifa, Naihati — rooms and suites, amenities, nearby attractions and guest reviews, with Book Now and WhatsApp.</p>
+          <div class="work-meta"><span class="tag">Website</span><span class="tag">Live</span><span class="work-links"><a class="btn-link" href="https://www.hotelredvelvet.in/" target="_blank" rel="noopener">Visit site ↗</a><a class="btn-link" href="projects/hotel-red-velvet.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <article class="work-item" data-k="web">
+          <div class="work-item-head"><h3 class="fw-b">Shyam Smriti Magazine</h3><span class="yr">2026 · Website</span></div>
+          <a class="work-img-wrap" href="projects/shyam-smriti.html" target="_blank" rel="noopener" aria-label="Open the Shyam Smriti Magazine project page in a new tab">
+            <span class="work-img-content"><img src="images/tour-shyam-smriti-1-800.webp" srcset="images/tour-shyam-smriti-1-480.webp 480w, images/tour-shyam-smriti-1-800.webp 800w, images/tour-shyam-smriti-1.webp 1600w" sizes="(max-width:767px) 92vw, 23vw" width="1600" height="909" loading="lazy" decoding="async" alt="Shyam Smriti Magazine website: issues"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Shyam Smriti</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">An online magazine for Sri Gokul Dham — browse the issues, read them online or download the PDF.</p>
+          <div class="work-meta"><span class="tag">Website</span><span class="tag">Live</span><span class="work-links"><a class="btn-link" href="https://shyam-smriti.onrender.com/" target="_blank" rel="noopener">Visit site ↗</a><a class="btn-link" href="projects/shyam-smriti.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <!-- Invoice Reminder: not linked (private n8n editor). Pictures are illustrations. -->
+        <article class="work-item" data-k="auto">
+          <div class="work-item-head"><h3 class="fw-b">Automated Invoice Reminder</h3><span class="yr">2026 · Automation</span></div>
+          <a class="work-img-wrap" href="projects/invoice-reminder.html" target="_blank" rel="noopener" aria-label="Open the Automated Invoice Reminder project page in a new tab">
+            <span class="work-img-content"><img src="images/invoice-reminder-1-800.webp" srcset="images/invoice-reminder-1-480.webp 480w, images/invoice-reminder-1-800.webp 800w, images/invoice-reminder-1.webp 1040w" sizes="(max-width:767px) 92vw, 23vw" width="1040" height="660" loading="lazy" decoding="async" alt="Illustration: Google Sheet to n8n workflow to client email"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Invoice Reminder</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">An n8n workflow that reads a Google Sheet of invoices and emails clients a polite follow-up on anything outstanding, on demand.</p>
+          <div class="work-meta"><span class="tag">n8n</span><span class="tag">Google Sheets</span><span class="tag">Email</span><span class="work-links"><a class="btn-link" href="projects/invoice-reminder.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <article class="work-item" data-k="soft">
+          <div class="work-item-head"><h3 class="fw-b">Bill Tracker</h3><span class="yr">2026 · Live app</span></div>
+          <a class="work-img-wrap" href="projects/bill-tracker.html" target="_blank" rel="noopener" aria-label="Open the Bill Tracker project page in a new tab">
+            <span class="work-img-content"><img src="images/bill-tracker-1-800.webp" srcset="images/bill-tracker-1-480.webp 480w, images/bill-tracker-1-800.webp 800w, images/bill-tracker-1.webp 1040w" sizes="(max-width:767px) 92vw, 23vw" width="1040" height="660" loading="lazy" decoding="async" alt="Bill Tracker dashboard on a phone with totals popup (sample data)"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Bill Tracker</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">Tracks due dates and autopay status for every bill, with a 3-day due-soon flag, due-date calendar and monthly summary.</p>
+          <div class="work-meta"><span class="tag">Vanilla JS</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="work-links"><a class="btn-link" href="https://noobiceps.github.io/Bill-Tracker-App/" target="_blank" rel="noopener">View live app ↗</a><a class="btn-link" href="projects/bill-tracker.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <!-- Work Together: pictures are illustrations -->
+        <article class="work-item" data-k="soft">
+          <div class="work-item-head"><h3 class="fw-b">Work Together App</h3><span class="yr">2026 · Live app</span></div>
+          <a class="work-img-wrap" href="projects/work-together.html" target="_blank" rel="noopener" aria-label="Open the Work Together App project page in a new tab">
+            <span class="work-img-content"><img src="images/work-together-1-800.webp" srcset="images/work-together-1-480.webp 480w, images/work-together-1-800.webp 800w, images/work-together-1.webp 1040w" sizes="(max-width:767px) 92vw, 23vw" width="1040" height="660" loading="lazy" decoding="async" alt="Illustration of the Work Together app: a shared task list, weekly progress ring and pod members"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Work Together</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">Create a private “pod” with your partner or team, share tasks and watch them get done together.</p>
+          <div class="work-meta"><span class="tag">Python</span><span class="tag">Render</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="work-links"><a class="btn-link" href="https://together-app-idqm.onrender.com/" target="_blank" rel="noopener">View live app ↗</a><a class="btn-link" href="projects/work-together.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <article class="work-item" data-k="soft">
+          <div class="work-item-head"><h3 class="fw-b">Expense Tracker</h3><span class="yr">2026 · Live app</span></div>
+          <a class="work-img-wrap" href="projects/expense-tracker.html" target="_blank" rel="noopener" aria-label="Open the Expense Tracker project page in a new tab">
+            <span class="work-img-content"><img src="images/expense-tracker-1-800.webp" srcset="images/expense-tracker-1-480.webp 480w, images/expense-tracker-1-800.webp 800w, images/expense-tracker-1.webp 1040w" sizes="(max-width:767px) 92vw, 23vw" width="1040" height="660" loading="lazy" decoding="async" alt="Expense Tracker app: add-expense form and expense list (sample data)"></span>
+            <span class="work-item-overlay"><span class="work-text-name">Expense Tracker</span><span class="work-overlay-hint">Open project ↗</span></span>
+          </a>
+          <p class="work-desc">Add and categorise expenses, see category totals as a percentage breakdown with a chart, and filter by date or category.</p>
+          <div class="work-meta"><span class="tag">Vanilla JS</span><span class="tag">Chart</span><span class="tag">GitHub Pages</span><span class="work-links"><a class="btn-link" href="https://noobiceps.github.io/expense-tracker/" target="_blank" rel="noopener">View live app ↗</a><a class="btn-link" href="projects/expense-tracker.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
+        </article>
+        <article class="work-item" data-k="soft">
+          <div class="work-item-head"><h3 class="fw-b">QR Guest Feedback</h3><span class="yr">Soon · In progress</span></div>
+          <div class="work-img-wrap" style="cursor:default">
+            <span class="work-img-content"><span class="soon"><svg viewBox="0 0 74 74" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="6" y="6" width="22" height="22" rx="3"/><rect x="46" y="6" width="22" height="22" rx="3"/><rect x="6" y="46" width="22" height="22" rx="3"/><path d="M13 13h8v8h-8zM53 13h8v8h-8zM13 53h8v8h-8z" fill="currentColor" stroke="none"/><path d="M40 8v14M40 34h12M34 46h10M54 46v8M44 56v12M60 60h8M34 66h4" stroke-linecap="round"/></svg><span>Coming soon</span></span></span>
+            <span class="work-item-overlay"><span class="work-text-name">Coming soon</span><span class="work-overlay-hint">In progress</span></span>
+          </div>
+          <p class="work-desc">Scan at checkout — happy guests get steered to a public review, while low ratings stay internal and pop up on your WhatsApp instead of going public.</p>
+          <div class="work-meta"><span class="tag">JS</span><span class="tag">Python</span><span class="tag">SQL</span><span class="work-links"></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW WE WORK (slides over the projects) ================= -->
+  <div class="section-group" data-overlap-previous>
+    <section class="section step" id="how-we-work" data-nav-zone>
+      <div class="container">
+        <div class="section-nav"><div>*How we work</div><div class="r"><span>The process</span><span>DevDuo Studio</span></div></div>
+        <div class="step-main">
+          <h2 class="h2" data-text-reveal>How we<br>work.</h2>
+          <div class="step-content">
+            <div class="step-item"><span class="n">(01)</span><div><h3 data-text-reveal>We understand your business</h3><p data-text-reveal>Before any code, we learn how your bills, guests, and stock actually move — the parts of your day that eat the most time and the ones you'd never trust to a template.</p></div></div>
+            <div class="step-item"><span class="n">(02)</span><div><h3 data-text-reveal>We design &amp; build</h3><p data-text-reveal>A personalised, AI-integrated app built around how you actually work — not a generic dashboard. We walk you through it before anything ships.</p></div></div>
+            <div class="step-item"><span class="n">(03)</span><div><h3 data-text-reveal>We host &amp; service it</h3><p data-text-reveal>Live, monitored, and maintained — we stay on as your business changes, so the software keeps up with you.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <!-- ================= 2) ABOUT (slides over the hero) ================= -->
   <section class="section about" id="about" data-overlap-previous data-nav-zone>
@@ -917,105 +1057,8 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
         <div class="about-desc">
           <h3 data-text-reveal>Who we are</h3>
           <p data-text-reveal>We're two developers who started out running businesses ourselves before we started building software for others.</p>
+          <p class="built-with"><b>Built with:</b> JavaScript, React, HTML/CSS · Node, Express, Python, Flask, SQLite · AWS, Render, n8n, Google Sheets</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 3) PROJECTS (sand -> espresso while scrolling) ================= -->
-  <section class="section work" id="projects" data-overlap-previous data-nav-zone>
-    <div class="container">
-      <div class="work-head-block">
-        <div class="work-head">
-          <div class="section-nav"><div>*Projects</div><div class="r"><span>Few of our projects</span><span>2026</span></div></div>
-          <div class="work-head-wrap"><h2 class="h2">Few of our<br>projects<br>(2026)</h2></div>
-        </div>
-      </div>
-
-      <div class="work-content">
-        <!-- Cinema QR: screenshots from the built-in demo data -->
-        <article class="work-item big">
-          <div class="work-item-head"><h3 class="fw-b">Cinema QR Food Ordering</h3><span class="yr">2026 · Cinema software</span></div>
-          <a class="work-img-wrap" href="projects/cinema-qr.html" target="_blank" rel="noopener" aria-label="Open the Cinema QR Food Ordering project page in a new tab">
-            <span class="work-img-content"><img src="images/cinema-qr-1-800.webp" srcset="images/cinema-qr-1-480.webp 480w, images/cinema-qr-1-800.webp 800w, images/cinema-qr-1.webp 1040w" sizes="(max-width:767px) 92vw, 46vw" width="1040" height="660" loading="lazy" decoding="async" alt="Cinema QR food ordering on a phone: seat menu, cart with GST and payment done (demo data)"></span>
-            <span class="work-item-overlay"><span class="work-text-name">Cinema QR</span><span class="work-overlay-hint">Open project ↗</span></span>
-          </a>
-          <p class="work-desc">Guests scan the QR on their seat, order snacks and pay by UPI; the kitchen gets a live order board and owners get reports and GST invoices.</p>
-          <div class="work-meta"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Razorpay</span><span class="work-links"><a class="btn-link" href="projects/cinema-qr.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
-        </article>
-        <!-- Saree Mall: demo e-commerce store -->
-        <article class="work-item big">
-          <div class="work-item-head"><h3 class="fw-b">Saree Mall</h3><span class="yr">2026 · E-commerce website</span></div>
-          <a class="work-img-wrap" href="projects/saree-mall.html" target="_blank" rel="noopener" aria-label="Open the Saree Mall project page in a new tab">
-            <span class="work-img-content"><img src="images/saree-mall-1-800.webp" srcset="images/saree-mall-1-480.webp 480w, images/saree-mall-1-800.webp 800w, images/saree-mall-1.webp 1040w" sizes="(max-width:767px) 92vw, 46vw" width="1040" height="660" loading="lazy" decoding="async" alt="Saree Mall e-commerce website: festive home page with shop menu, search, wishlist and bag"></span>
-            <span class="work-item-overlay"><span class="work-text-name">Saree Mall</span><span class="work-overlay-hint">Open project ↗</span></span>
-          </a>
-          <p class="work-desc">A saree boutique's online store: collections with filters, product pages with blouse options, a bag with coupons and a quick checkout.</p>
-          <div class="work-meta"><span class="tag">E-commerce</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span><span class="work-links"><a class="btn-link" href="https://ankitaprasad1480-coder.github.io/Saree_Mall_Demo/" target="_blank" rel="noopener">View demo store ↗</a><a class="btn-link" href="projects/saree-mall.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
-        </article>
-
-        <!-- Restaurant Inventory: not linked (live system for a working restaurant). Real screenshots, phone numbers blurred. -->
-        <article class="work-item big">
-          <div class="work-item-head"><h3 class="fw-b">Restaurant Inventory &amp; Procurement</h3><span class="yr">2026 · Live app</span></div>
-          <a class="work-img-wrap" href="projects/restaurant-inventory.html" target="_blank" rel="noopener" aria-label="Open the Restaurant Inventory project page in a new tab">
-            <span class="work-img-content"><img src="images/restaurant-inventory-intro-800.webp" srcset="images/restaurant-inventory-intro-480.webp 480w, images/restaurant-inventory-intro-800.webp 800w, images/restaurant-inventory-intro.webp 1040w" sizes="(max-width:767px) 92vw, 46vw" width="1040" height="660" loading="lazy" decoding="async" alt="Restaurant Inventory app: the ten modules - dashboard, items, vendors, incoming stock, kitchen issue, waste, vendor payment, ledger, deleted items and CSV import - for multiple outlets"></span>
-            <span class="work-item-overlay"><span class="work-text-name">Restaurant Inventory</span><span class="work-overlay-hint">Open project ↗</span></span>
-          </a>
-          <p class="work-desc">Multi-outlet stock, kitchen issues, waste and a vendor ledger with running due balances, plus Excel import — live on an AWS server for a working restaurant.</p>
-          <div class="work-meta"><span class="tag">Node</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="tag">AWS EC2</span><span class="work-links"><a class="btn-link" href="projects/restaurant-inventory.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
-        </article>
-
-        <!-- Work Together: pictures are illustrations -->
-        <article class="work-item">
-          <div class="work-item-head"><h3 class="fw-b">Work Together App</h3><span class="yr">2026 · Live app</span></div>
-          <a class="work-img-wrap" href="projects/work-together.html" target="_blank" rel="noopener" aria-label="Open the Work Together App project page in a new tab">
-            <span class="work-img-content"><img src="images/work-together-1-800.webp" srcset="images/work-together-1-480.webp 480w, images/work-together-1-800.webp 800w, images/work-together-1.webp 1040w" sizes="(max-width:767px) 92vw, 23vw" width="1040" height="660" loading="lazy" decoding="async" alt="Illustration of the Work Together app: a shared task list, weekly progress ring and pod members"></span>
-            <span class="work-item-overlay"><span class="work-text-name">Work Together</span><span class="work-overlay-hint">Open project ↗</span></span>
-          </a>
-          <p class="work-desc">Create a private “pod” with your partner or team, share tasks and watch them get done together.</p>
-          <div class="work-meta"><span class="tag">Python</span><span class="tag">Render</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="work-links"><a class="btn-link" href="https://together-app-idqm.onrender.com/" target="_blank" rel="noopener">View live app ↗</a><a class="btn-link" href="projects/work-together.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-item-head"><h3 class="fw-b">Expense Tracker</h3><span class="yr">2026 · Live app</span></div>
-          <a class="work-img-wrap" href="projects/expense-tracker.html" target="_blank" rel="noopener" aria-label="Open the Expense Tracker project page in a new tab">
-            <span class="work-img-content"><img src="images/expense-tracker-1-800.webp" srcset="images/expense-tracker-1-480.webp 480w, images/expense-tracker-1-800.webp 800w, images/expense-tracker-1.webp 1040w" sizes="(max-width:767px) 92vw, 23vw" width="1040" height="660" loading="lazy" decoding="async" alt="Expense Tracker app: add-expense form and expense list (sample data)"></span>
-            <span class="work-item-overlay"><span class="work-text-name">Expense Tracker</span><span class="work-overlay-hint">Open project ↗</span></span>
-          </a>
-          <p class="work-desc">Add and categorise expenses, see category totals as a percentage breakdown with a chart, and filter by date or category.</p>
-          <div class="work-meta"><span class="tag">Vanilla JS</span><span class="tag">Chart</span><span class="tag">GitHub Pages</span><span class="work-links"><a class="btn-link" href="https://noobiceps.github.io/expense-tracker/" target="_blank" rel="noopener">View live app ↗</a><a class="btn-link" href="projects/expense-tracker.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
-        </article>
-
-        <article class="work-item big">
-          <div class="work-item-head"><h3 class="fw-b">Bill Tracker</h3><span class="yr">2026 · Live app</span></div>
-          <a class="work-img-wrap" href="projects/bill-tracker.html" target="_blank" rel="noopener" aria-label="Open the Bill Tracker project page in a new tab">
-            <span class="work-img-content"><img src="images/bill-tracker-1-800.webp" srcset="images/bill-tracker-1-480.webp 480w, images/bill-tracker-1-800.webp 800w, images/bill-tracker-1.webp 1040w" sizes="(max-width:767px) 92vw, 46vw" width="1040" height="660" loading="lazy" decoding="async" alt="Bill Tracker dashboard on a phone with totals popup (sample data)"></span>
-            <span class="work-item-overlay"><span class="work-text-name">Bill Tracker</span><span class="work-overlay-hint">Open project ↗</span></span>
-          </a>
-          <p class="work-desc">Tracks due dates and autopay status for every bill, with a 3-day due-soon flag, due-date calendar and monthly summary.</p>
-          <div class="work-meta"><span class="tag">Vanilla JS</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="work-links"><a class="btn-link" href="https://noobiceps.github.io/Bill-Tracker-App/" target="_blank" rel="noopener">View live app ↗</a><a class="btn-link" href="projects/bill-tracker.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
-        </article>
-
-        <!-- Invoice Reminder: not linked (private n8n editor). Pictures are illustrations. -->
-        <article class="work-item">
-          <div class="work-item-head"><h3 class="fw-b">Automated Invoice Reminder</h3><span class="yr">2026 · Automation</span></div>
-          <a class="work-img-wrap" href="projects/invoice-reminder.html" target="_blank" rel="noopener" aria-label="Open the Automated Invoice Reminder project page in a new tab">
-            <span class="work-img-content"><img src="images/invoice-reminder-1-800.webp" srcset="images/invoice-reminder-1-480.webp 480w, images/invoice-reminder-1-800.webp 800w, images/invoice-reminder-1.webp 1040w" sizes="(max-width:767px) 92vw, 23vw" width="1040" height="660" loading="lazy" decoding="async" alt="Illustration: Google Sheet to n8n workflow to client email"></span>
-            <span class="work-item-overlay"><span class="work-text-name">Invoice Reminder</span><span class="work-overlay-hint">Open project ↗</span></span>
-          </a>
-          <p class="work-desc">An n8n workflow that reads a Google Sheet of invoices and emails clients a polite follow-up on anything outstanding, on demand.</p>
-          <div class="work-meta"><span class="tag">n8n</span><span class="tag">Google Sheets</span><span class="tag">Email</span><span class="work-links"><a class="btn-link" href="projects/invoice-reminder.html" target="_blank" rel="noopener">Project details ↗</a></span></div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-item-head"><h3 class="fw-b">QR Guest Feedback</h3><span class="yr">Soon · In progress</span></div>
-          <div class="work-img-wrap" style="cursor:default">
-            <span class="work-img-content"><span class="soon"><svg viewBox="0 0 74 74" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="6" y="6" width="22" height="22" rx="3"/><rect x="46" y="6" width="22" height="22" rx="3"/><rect x="6" y="46" width="22" height="22" rx="3"/><path d="M13 13h8v8h-8zM53 13h8v8h-8zM13 53h8v8h-8z" fill="currentColor" stroke="none"/><path d="M40 8v14M40 34h12M34 46h10M54 46v8M44 56v12M60 60h8M34 66h4" stroke-linecap="round"/></svg><span>Coming soon</span></span></span>
-            <span class="work-item-overlay"><span class="work-text-name">Coming soon</span><span class="work-overlay-hint">In progress</span></span>
-          </div>
-          <p class="work-desc">Scan at checkout — happy guests get steered to a public review, while low ratings stay internal and pop up on your WhatsApp instead of going public.</p>
-          <div class="work-meta"><span class="tag">JS</span><span class="tag">Python</span><span class="tag">SQL</span><span class="work-links"></span></div>
-        </article>
       </div>
     </div>
   </section>
@@ -1062,85 +1105,11 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
     </div>
   </section>
 
-  <!-- ================= 5) TECH STACK (giant letters fly in, cards rise) ================= -->
-  <section class="section service" data-nav-zone>
-    <div class="service-block">
-      <div class="service-label section-nav"><div>*Tech stack</div><div class="r"><span>What we build with</span><span>DevDuo Studio</span></div></div>
-      <div class="container service-wrapper">
-        <div class="service-head" aria-hidden="true"><div class="service-text">Tech stack</div></div>
-        <div class="service-content">
-          <div class="service-item"><span class="k">(01)</span><h3>Frontend</h3><ul class="checks"><li>JS</li><li>React</li><li>HTML</li><li>CSS</li></ul></div>
-          <div class="service-item"><span class="k">(02)</span><h3>Backend</h3><ul class="checks"><li>Node</li><li>Express</li><li>Flask</li><li>Python</li><li>SQLite</li></ul></div>
-          <div class="service-item"><span class="k">(03)</span><h3>Infra</h3><ul class="checks"><li>AWS / Cloud Hosting</li><li>n8n</li></ul></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 6) WEBSITES + HOW WE WORK (slides over the stack) ================= -->
-  <div class="section-group" data-overlap-previous>
-    <section class="section plan" data-nav-zone>
-      <div class="container">
-        <div class="section-nav"><div>*Websites</div><div class="r"><span>Websites we've built</span><span>2026</span></div></div>
-        <div class="plan-top">
-          <div class="stackline"><span class="tag">JS</span><span class="tag">HTML</span><span class="tag">CSS Flex &amp; Grid</span><span class="tag">Render</span></div>
-          <h2 class="text-48" data-text-reveal>Websites we've built — hotel websites, a restaurant and banquet hall, and an online magazine.</h2>
-        </div>
-        <div class="plan-content">
-          <article class="plan-item">
-            <div class="plan-item-head"><span>Website</span><span class="pill">2026 · Live</span></div>
-            <h3 class="plan-name"><a href="projects/hotel-mahal.html" target="_blank" rel="noopener">Hotel Mahal</a></h3>
-            <a class="plan-shot" href="projects/hotel-mahal.html" target="_blank" rel="noopener" aria-label="Open the Hotel Mahal project page in a new tab"><img src="images/tour-hotel-mahal-1-800.webp" srcset="images/tour-hotel-mahal-1-480.webp 480w, images/tour-hotel-mahal-1-800.webp 800w, images/tour-hotel-mahal-1.webp 1600w" sizes="(max-width:767px) 92vw, 31vw" width="1600" height="909" loading="lazy" decoding="async" data-label="Welcome" alt="Hotel Mahal website: Welcome"></a>
-            <p class="plan-desc">A website for a hotel in Chinsurah, Hooghly — rooms, restaurant and banquet hall with a photo gallery, plus enquiry and WhatsApp buttons.</p>
-            <ul class="checks"><li>Rooms</li><li>Restaurant</li><li>Banquet</li><li>Gallery</li><li>Contact</li></ul>
-            <a class="btn-pill" href="https://hotelmahal.in/" target="_blank" rel="noopener"><span class="roll"><span>Visit site ↗</span><span aria-hidden="true">Visit site ↗</span></span></a>
-            <a class="btn-link" href="projects/hotel-mahal.html" target="_blank" rel="noopener" style="margin-left:1.2em">Project details ↗</a>
-          </article>
-          <article class="plan-item">
-            <div class="plan-item-head"><span>Website</span><span class="pill">2026 · Live</span></div>
-            <h3 class="plan-name"><a href="projects/hotel-red-velvet.html" target="_blank" rel="noopener">Hotel Red Velvet</a></h3>
-            <a class="plan-shot" href="projects/hotel-red-velvet.html" target="_blank" rel="noopener" aria-label="Open the Hotel Red Velvet project page in a new tab"><img src="images/tour-hotel-red-velvet-1-800.webp" srcset="images/tour-hotel-red-velvet-1-480.webp 480w, images/tour-hotel-red-velvet-1-800.webp 800w, images/tour-hotel-red-velvet-1.webp 1600w" sizes="(max-width:767px) 92vw, 31vw" width="1600" height="909" loading="lazy" decoding="async" data-label="Welcome" alt="Hotel Red Velvet website: Welcome"></a>
-            <p class="plan-desc">A website for a hotel in Garifa, Naihati — rooms and suites, amenities, nearby attractions and guest reviews, with Book Now and WhatsApp.</p>
-            <ul class="checks"><li>Rooms</li><li>Amenities</li><li>Attractions</li><li>Gallery</li><li>Contact</li></ul>
-            <a class="btn-pill" href="https://www.hotelredvelvet.in/" target="_blank" rel="noopener"><span class="roll"><span>Visit site ↗</span><span aria-hidden="true">Visit site ↗</span></span></a>
-            <a class="btn-link" href="projects/hotel-red-velvet.html" target="_blank" rel="noopener" style="margin-left:1.2em">Project details ↗</a>
-          </article>
-          <article class="plan-item">
-            <div class="plan-item-head"><span>Website</span><span class="pill">2026 · Live</span></div>
-            <h3 class="plan-name"><a href="projects/shyam-smriti.html" target="_blank" rel="noopener">Shyam Smriti Magazine</a></h3>
-            <a class="plan-shot" href="projects/shyam-smriti.html" target="_blank" rel="noopener" aria-label="Open the Shyam Smriti Magazine project page in a new tab"><img src="images/tour-shyam-smriti-1-800.webp" srcset="images/tour-shyam-smriti-1-480.webp 480w, images/tour-shyam-smriti-1-800.webp 800w, images/tour-shyam-smriti-1.webp 1600w" sizes="(max-width:767px) 92vw, 31vw" width="1600" height="909" loading="lazy" decoding="async" data-label="Issues" alt="Shyam Smriti Magazine website: issues"></a>
-            <p class="plan-desc">An online magazine for Sri Gokul Dham — browse the issues, read them online or download the PDF.</p>
-            <ul class="checks"><li>Browse the issues</li><li>Read online</li><li>Download the PDF</li></ul>
-            <a class="btn-pill" href="https://shyam-smriti.onrender.com/" target="_blank" rel="noopener"><span class="roll"><span>Visit site ↗</span><span aria-hidden="true">Visit site ↗</span></span></a>
-            <a class="btn-link" href="projects/shyam-smriti.html" target="_blank" rel="noopener" style="margin-left:1.2em">Project details ↗</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section step" id="services" data-nav-zone>
-      <div class="container">
-        <div class="section-nav"><div>*How we work</div><div class="r"><span>The process</span><span>DevDuo Studio</span></div></div>
-        <div class="step-main">
-          <h2 class="h2" data-text-reveal>How we<br>work.</h2>
-          <div class="step-content">
-            <div class="step-item"><span class="n">(01)</span><div><h3 data-text-reveal>We understand your business</h3><p data-text-reveal>Before any code, we learn how your bills, guests, and stock actually move — the parts of your day that eat the most time and the ones you'd never trust to a template.</p></div></div>
-            <div class="step-item"><span class="n">(02)</span><div><h3 data-text-reveal>We design &amp; curate</h3><p data-text-reveal>A personalised, AI-integrated app built around how you actually work — not a generic dashboard. We walk you through it before anything ships.</p></div></div>
-            <div class="step-item"><span class="n">(03)</span><div><h3 data-text-reveal>We host &amp; service it</h3><p data-text-reveal>Live, monitored, and maintained — we stay on as your business changes, so the software keeps up with you.</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- ================= 7) TOOLS (client reviews hidden until real ones are in) =================
-       PLACEHOLDERS: the quote text in ALL of these reviews is sample wording for layout only.
-       Replace with real words (and get each person's OK) before promoting the site. -->
-  <section class="section review" id="tools" data-nav-zone>
-    <div class="container">
+  <!-- ================= CLIENT REVIEWS (hidden until real ones are in) =================
+       Add REAL quotes, then restore this block as a section (styles and accordion script are still in place). -->
       <!-- SAMPLE REVIEWS HIDDEN (SEO audit 2026-12-16): the quotes below are placeholder wording.
            To bring the section back, put REAL quotes (with each client's OK) in place of these,
-           remove this comment wrapper, and re-add the "Reviews" links in the top nav, mobile menu and footer.
+           remove this comment wrapper, wrap it in <section class="section review" data-nav-zone><div class="container">...</div></section>, and add a Reviews link to the menu.
       <div class="section-nav"><div>*Client Reviews</div><div class="r"><span>Testimonials</span><span>2026</span></div></div>
       <h2 class="h2 review-head" data-text-reveal>Our clients<br>say</h2>
       <div class="partner-list">
@@ -1167,39 +1136,6 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
       </div>
     </div>
       -->
-    <div class="tools">
-      <div class="container section-nav"><div>*Tools</div><div class="r"><span>What our projects run on</span><span>Hover to pause</span></div></div>
-      <div class="logo-rows" role="img" aria-label="Tools we build with: Node, Express, SQLite, Python, Flask, React, JS, AWS, n8n, Google Sheets, Render, GitHub Pages, HTML, CSS">
-        <div class="logo-row" data-tr-marquee>
-          <div class="logo-panel" aria-hidden="true"><span class="logo-tile"><i>N</i>Node</span><span class="logo-tile"><i>Ex</i>Express</span><span class="logo-tile"><i>SQ</i>SQLite</span><span class="logo-tile"><i>Py</i>Python</span><span class="logo-tile"><i>Fl</i>Flask</span><span class="logo-tile"><i>R</i>React</span><span class="logo-tile"><i>JS</i>JavaScript</span></div>
-          <div class="logo-panel" aria-hidden="true"><span class="logo-tile"><i>N</i>Node</span><span class="logo-tile"><i>Ex</i>Express</span><span class="logo-tile"><i>SQ</i>SQLite</span><span class="logo-tile"><i>Py</i>Python</span><span class="logo-tile"><i>Fl</i>Flask</span><span class="logo-tile"><i>R</i>React</span><span class="logo-tile"><i>JS</i>JavaScript</span></div>
-        </div>
-        <div class="logo-row" data-tr-marquee data-reverse>
-          <div class="logo-panel" aria-hidden="true"><span class="logo-tile"><i>AW</i>AWS</span><span class="logo-tile"><i>n8</i>n8n</span><span class="logo-tile"><i>GS</i>Google Sheets</span><span class="logo-tile"><i>Re</i>Render</span><span class="logo-tile"><i>GH</i>GitHub Pages</span><span class="logo-tile"><i>H</i>HTML</span><span class="logo-tile"><i>C</i>CSS</span></div>
-          <div class="logo-panel" aria-hidden="true"><span class="logo-tile"><i>AW</i>AWS</span><span class="logo-tile"><i>n8</i>n8n</span><span class="logo-tile"><i>GS</i>Google Sheets</span><span class="logo-tile"><i>Re</i>Render</span><span class="logo-tile"><i>GH</i>GitHub Pages</span><span class="logo-tile"><i>H</i>HTML</span><span class="logo-tile"><i>C</i>CSS</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= WHAT WE BUILD (each opens its own page in a new tab) ================= -->
-  <section class="section svc" id="what-we-build" data-nav-zone>
-    <div class="container">
-      <div class="section-nav"><div>*What we build</div><div class="r"><span>Services</span><span>India</span></div></div>
-      <div class="svc-top">
-        <h2 class="h2">Websites,<br>apps &amp;<br>automation.</h2>
-        <p class="text-24">Websites, software and automation for hotels, restaurants, cinemas, shops and growing businesses across India.</p>
-      </div>
-      <div class="svc-grid">
-          <a class="svc-card" href="services/website-design-development.html" target="_blank" rel="noopener"><span class="k">(01)</span><h3>Website design & development</h3><p>Fast, mobile-first business websites that are easy to find on Google.</p><span class="go">Learn more ↗</span></a>
-          <a class="svc-card" href="services/hotel-website-design.html" target="_blank" rel="noopener"><span class="k">(02)</span><h3>Hotel & resort websites</h3><p>Rooms, banquet, gallery, WhatsApp and enquiry buttons that bring direct bookings.</p><span class="go">Learn more ↗</span></a>
-          <a class="svc-card" href="services/cinema-theatre-software.html" target="_blank" rel="noopener"><span class="k">(03)</span><h3>Cinema & theatre software</h3><p>In-seat QR food ordering, online payment, kitchen screens and GST invoices.</p><span class="go">Learn more ↗</span></a>
-          <a class="svc-card" href="services/restaurant-software.html" target="_blank" rel="noopener"><span class="k">(04)</span><h3>Restaurant software</h3><p>Inventory, vendor ledger, kitchen issue and waste tracking for one or many outlets.</p><span class="go">Learn more ↗</span></a>
-          <a class="svc-card" href="services/custom-software-development.html" target="_blank" rel="noopener"><span class="k">(05)</span><h3>Custom software & web apps</h3><p>Dashboards and tools built around how your business actually works.</p><span class="go">Learn more ↗</span></a>
-          <a class="svc-card" href="services/business-automation.html" target="_blank" rel="noopener"><span class="k">(06)</span><h3>Business automation & AI</h3><p>n8n workflows, reminders and AI helpers that do the repetitive work for you.</p><span class="go">Learn more ↗</span></a>
-      </div>
-    </div>
-  </section>
 
   <!-- ================= FAQ ================= -->
   <section class="section faq" id="faq" data-nav-zone>
@@ -1233,6 +1169,7 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
         <h2 class="text-16 dim" style="margin-bottom:1.2em">*Let's talk</h2>
         <p class="text-48 footer-title" data-text-reveal>Tell us what your business is spending too much time tracking by hand.</p>
         <div class="footer-cta">
+          <a class="cta-big" href="/contact.html">Tell us about your project →</a>
           <a class="btn-link" href="mailto:devduostudio26@gmail.com">devduostudio26@gmail.com<span class="btn-ic"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span></a>
           <button class="copy-btn" type="button" data-copy="devduostudio26@gmail.com">Copy email</button>
           <a class="btn-link" href="https://wa.me/917980937266" target="_blank" rel="noopener">WhatsApp +91 79809 37266<span class="btn-ic"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span></a>
@@ -1240,9 +1177,9 @@ html.js.hero-ready [data-hero-head], html.js.hero-ready [data-hero-text]{ visibi
         </div>
       </div>
       <div class="footer-links">
-        <div><h3 class="fh">Explore</h3><ul><li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#automation">Automation</a></li></ul></div>
+        <div><h3 class="fh">Explore</h3><ul><li><a href="#top">Home</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#how-we-work">How we work</a></li><li><a href="#about">About</a></li></ul></div>
         <div><h3 class="fh">Services</h3><ul><li><a href="services/website-design-development.html" target="_blank" rel="noopener">Website design & development</a></li><li><a href="services/ecommerce-website-development.html" target="_blank" rel="noopener">E-commerce websites</a></li><li><a href="services/hotel-website-design.html" target="_blank" rel="noopener">Hotel & resort websites</a></li><li><a href="services/cinema-theatre-software.html" target="_blank" rel="noopener">Cinema & theatre software</a></li><li><a href="services/restaurant-software.html" target="_blank" rel="noopener">Restaurant software</a></li><li><a href="services/custom-software-development.html" target="_blank" rel="noopener">Custom software & web apps</a></li><li><a href="services/business-automation.html" target="_blank" rel="noopener">Business automation & AI</a></li></ul></div>
-        <div><h3 class="fh">Studio</h3><ul><li><a href="#services">How we work</a></li><li><a href="#faq">FAQ</a></li><li><a href="/contact.html">Contact</a></li><li><a href="https://wa.me/917980937266" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+917980937266">+91 79809 37266</a></li><li><a href="/privacy.html">Privacy &amp; cookies</a></li><li><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></li></ul></div>
+        <div><h3 class="fh">Studio</h3><ul><li><a href="#how-we-work">How we work</a></li><li><a href="#faq">FAQ</a></li><li><a href="/contact.html">Contact</a></li><li><a href="https://wa.me/917980937266" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+917980937266">+91 79809 37266</a></li><li><a href="/privacy.html">Privacy &amp; cookies</a></li><li><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></li></ul></div>
         <div><h3 class="fh">Back</h3><a class="btn-link" href="#top" data-back-top>Back to Top<span class="btn-ic" style="transform:rotate(-90deg)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span></a></div>
       </div>
     </div>
