@@ -1,0 +1,8 @@
+# Old page URLs from the previous site -> new locations
+Redirect 301 /about.html /#about
+Redirect 301 /automation.html /services/business-automation.html
+Redirect 301 /projects.html /#projects
+Redirect 301 /services.html /#services
+
+# Custom not-found page
+ErrorDocument 404 /404.html
