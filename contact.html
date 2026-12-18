@@ -217,7 +217,7 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
                   <select id="phone_code" name="phone_code" aria-label="Country code">
                     <option value="+91" selected>+91</option><option value="+1">+1</option><option value="+44">+44</option><option value="+61">+61</option><option value="+971">+971</option><option value="+966">+966</option><option value="+974">+974</option><option value="+65">+65</option><option value="+977">+977</option><option value="+880">+880</option><option value="+94">+94</option><option value="+49">+49</option>
                   </select>
-                  <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="15">
+                  <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9][0-9 \-]{5,14}" title="Numbers only, at least 6 digits" placeholder="98765 43210">
                 </div>
               </div>
               <div class="field"><label for="business">Your business</label><input id="business" name="business" type="text" maxlength="100" placeholder="Hotel, cinema, shop…"></div>

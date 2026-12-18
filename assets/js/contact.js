@@ -45,6 +45,13 @@
     status.className = 'status' + (kind ? ' ' + kind : '');
   }
 
+  // Phone: keep digits, spaces and dashes only (typed or pasted)
+  var phone = form.elements['phone'];
+  phone.addEventListener('input', function () {
+    var clean = phone.value.replace(/[^0-9 \-]/g, '').slice(0, 15);
+    if (clean !== phone.value) phone.value = clean;
+  });
+
   // Clear the error mark as soon as a field is fixed
   form.addEventListener('input', function (e) {
     if (e.target.getAttribute('aria-invalid') === 'true' && e.target.checkValidity()) e.target.removeAttribute('aria-invalid');
@@ -56,8 +63,8 @@
     // Bots that fill every field get a fake "sent" and nothing is sent
     if (form.website.value) { showDone(); return; }
 
-    var bad = Array.prototype.filter.call(form.querySelectorAll('[required]'), function (el) {
-      var ok = el.checkValidity() && el.value.trim() !== '';
+    var bad = Array.prototype.filter.call(form.querySelectorAll('[required], #phone'), function (el) {
+      var ok = el.checkValidity() && (el.value.trim() !== '' || !el.required);
       if (ok) el.removeAttribute('aria-invalid'); else el.setAttribute('aria-invalid', 'true');
       return !ok;
     });
